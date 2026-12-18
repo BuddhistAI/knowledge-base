@@ -33,6 +33,8 @@ Files to read (all in public repos; raw URL pattern `https://raw.githubuserconte
 | `tasks/<task>/results/<code>/runs/*/result.json` | buddhist-benchmarks | One leaderboard row each: scores per split (mean, std, runs), usage, model, skill ref, date, by. |
 | `tasks/<task>/results/<code>/skills.json` | buddhist-benchmarks | Display name, status (`promoted`, `challenger`, `baseline`, `reference`), approach, made by, `hidden`, `baseline`. |
 | `models.json` | buddhist-benchmarks | Model names, provider, price tier, list prices with date and source. |
+| `test-sets/test-sets.json` | knowledge-base | Catalog of exam papers, question sets and benchmarks (tradition, language, made by, level, access, status here), for the app's Resources section. Generated from `test-sets.yml`. |
+| `test-sets/partners.json` | knowledge-base | Partners that agreed to be named (exam boards, monasteries, universities, temples, funders): logo, link, country, tradition, roles. Generated from `partners.yml`. |
 | `external.json` | buddhist-benchmarks | Leaderboards run by others (BDRC Tibetan OCR), shown as link-out cards. |
 | `STATE.md` | buddhist-benchmarks | Summary for funders (generated). |
 | `tracks/index.json`, `tracks/*/results/*/runs/*/{run.json,scores.json}` | buddhist-bench | BuddhistBench tracks and model runs (skip `dry_run` and the `example` split). |

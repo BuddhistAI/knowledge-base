@@ -6,6 +6,7 @@ import sys
 from pages import ROOT, load
 import directory
 import languages
+import testsets
 
 AREAS = {"Texts", "Translation", "Study and teaching", "Art and visual", "Practice", "Centers and projects", "Personal setups"}
 TASK_KEYS = ["id", "title", "area", "summary", "status", "related", "benchmarks", "leaderboard", "skills", "contributors"]
@@ -52,6 +53,7 @@ for fid, f in flows.items():
 
 errors += directory.check(set(tasks))
 errors += languages.check()
+errors += testsets.check(set(tasks))
 
 r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build.py"), "--check"], capture_output=True, text=True)
 if r.returncode:
@@ -60,4 +62,4 @@ if r.returncode:
 if errors:
     print("\n".join(errors))
     sys.exit(1)
-print(f"OK: {len(tasks)} tasks, {len(flows)} workflows, {len(directory.load('projects'))} projects, {len(directory.load('datasets'))} datasets, {len(languages.load())} languages")
+print(f"OK: {len(tasks)} tasks, {len(flows)} workflows, {len(directory.load('projects'))} projects, {len(directory.load('datasets'))} datasets, {len(languages.load())} languages, {len(testsets.load())} test sets")

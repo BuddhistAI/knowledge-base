@@ -20,9 +20,9 @@ updated: 2026-11-18
 | --- | --- | --- |
 | 1 | [Homepage](https://buddhistai.github.io/) | Reads what BuddhistAI is and who takes part (contributors row). |
 | 2 | [STATE.md](https://github.com/BuddhistAI/buddhist-benchmarks/blob/main/STATE.md) and the [leaderboard](https://buddhistai.github.io/buddhist-benchmarks/) | Sees which tasks have benchmarks and results. |
-| 3 | [Languages](../../languages/README.md) and [Directory](../../directory/README.md) | Sees data and projects per language, and who builds what. |
+| 3 | [Languages](../../languages/README.md), [Directory](../../directory/README.md) and [Test sets](../../test-sets/README.md) | Sees data and projects per language, who builds what, and which traditions and languages have no test yet. |
 | 4 | [Donate compute](https://github.com/BuddhistAI/buddhist-benchmarks/issues/new?template=donate-compute.yml) or [Discussions](https://github.com/orgs/BuddhistAI/discussions) | Offers support or asks a question. |
 
 ## Pages this journey touches
 
-Homepage top and contributors row, STATE.md, leaderboard, Languages, Directory, Governance, the donate form.
+Homepage top and contributors row, STATE.md, leaderboard, Languages, Directory, Governance, the donate form, the [Test sets](../../test-sets/README.md) page.
