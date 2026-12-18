@@ -83,7 +83,7 @@ Inputs: the website brief from the 15 Dec 2026 meeting with the Italian Buddhist
 - Lists the evaluations today with their test material, who judged, and a date; says public votes are a first view, not authoritative.
 - Mission 2 becomes a five-step loop (build tests, run, find gaps, fill, test again), with the AI-search route first and the training route as slower; example gap: Lamdre questions answered with Lamrim. Each tradition fills its own gaps; we build tools, train, support and measure; no promise on speed.
 - Gives institutions three steps to start (choose a subject, name reviewers, review AI answers) and adds a short FAQ.
-- Adds a "Who judged this ranking" list per evaluation (NT, 2026-12-18): name, title, institution, tradition and answers reviewed for examiners who agree; "Anonymous examiner" otherwise. Planned.
+- Adds a "Who judged this ranking" list per evaluation (NT, 2026-12-18): every examiner is named with a public profile (name, title, institution, tradition, years of study, positions held) and the number of answers reviewed. No anonymous examiners: NT wants this to give weight to the evaluations and to select examiners. People who prefer not to be named can vote in public voting. Planned.
 - Follows the brief's rules: no WeBuddhist branding line, no lab claims, no pilots, funding figures or payments, no names without agreement.
 
 ## Journeys and pages
