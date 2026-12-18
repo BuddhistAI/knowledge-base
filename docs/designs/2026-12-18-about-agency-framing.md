@@ -74,6 +74,18 @@ New sidebar item **About**, between Resources and Support. Sections, in order:
 
 buddhistai.org (the app) is the site users open. buddhistai.github.io is the older static homepage; it should link to buddhistai.org/about.
 
+## Revision 2 (same day): colleagues' input
+
+Inputs: the website brief from the 15 Dec 2026 meeting with the Italian Buddhist Union, and the colleagues' "Authentic Dharma for Everyone in the Age of AI" About page and slides. The mockup now:
+
+- Opens with the task and with "authentic Dharma in AI answers", and adds a "Why this matters" section (the risk and the hope; AI does not replace teachers).
+- Explains AI as a student with gaps who must pass an exam before you hire it (joins the two pictures).
+- Lists the evaluations today with their test material, who judged, and a date; says public votes are a first view, not authoritative.
+- Mission 2 becomes a five-step loop (build tests, run, find gaps, fill, test again), with the AI-search route first and the training route as slower; example gap: Lamdre questions answered with Lamrim. Each tradition fills its own gaps; we build tools, train, support and measure; no promise on speed.
+- Gives institutions three steps to start (choose a subject, name reviewers, review AI answers) and adds a short FAQ.
+- Adds a "Who judged this ranking" list per evaluation (NT, 2026-12-18): name, title, institution, tradition and answers reviewed for examiners who agree; "Anonymous examiner" otherwise. Planned.
+- Follows the brief's rules: no WeBuddhist branding line, no lab claims, no pilots, funding figures or payments, no names without agreement.
+
 ## Journeys and pages
 
 - `understand-the-field`: step 1 changes from "Reads what BuddhistAI is (homepage)" to "Reads the About page: what, who, why, the two missions, what is ready". Update `ux/journeys/understand-the-field.md` when built.
