@@ -236,7 +236,7 @@ def render(tasks, languages):
 
 
 LINEAGES = ["Nyingma", "Kagyu", "Sakya", "Geluk", "Jonang", "Rimé"]
-PAPER_FIELDS = {"id", "lineage", "title", "subject", "year_of_study", "exam_year", "format", "note"}
+PAPER_FIELDS = {"id", "lineage", "institution", "institution_bo", "title", "subject", "year_of_study", "exam_year", "format", "note"}
 PAPER_FORMATS = ["Typed text", "Scan (PDF)", "Photos", "Book (EPUB)"]
 
 
@@ -249,7 +249,7 @@ def check_papers():
     for e in load_papers():
         where = f"test-sets/exam-papers.yml {e.get('id')}"
         if set(e) - PAPER_FIELDS:
-            errors.append(f"{where}: unknown fields {sorted(set(e) - PAPER_FIELDS)} (never add institution, teacher or file links)")
+            errors.append(f"{where}: unknown fields {sorted(set(e) - PAPER_FIELDS)} (never add teachers, students or file links)")
         if not re.fullmatch(r"BB-\d{3}", str(e.get("id"))) or e["id"] in seen:
             errors.append(f"{where}: id must be a new BB-NNN register id")
         seen.add(e.get("id"))
@@ -272,18 +272,22 @@ def render_papers():
              "[BuddhistBench](https://github.com/BuddhistAI/buddhist-bench) (see [Test papers and test sets](README.md)). "
              "This page lists each one, so partners can see what we have and what is missing.", "",
              "- We do not publish the papers or their questions. They stay private until the institution that wrote them gives written permission.",
-             "- We do not name the institution until it agrees to be credited. Institution names are removed from the titles below.",
+             "- **Institution** is the monastery, nunnery or college that set the paper, as written at the top of the paper. Empty means the paper does not show it, or we have not checked yet. "
+             "Listing a paper here does not mean the institution is a partner: see [Partners](README.md#partners).",
              "- The list is not checked yet: some files may be copies of others, or not exam papers. *Photos* rows are batches of photos not yet sorted into papers.",
              "- **Subject** is filled only when the title names the text. Empty cells mean we do not know yet.", "",
-             "| Lineage | Files |", "| --- | --- |"]
-    for l in LINEAGES:
-        lines.append(f"| [{l}](#{l.lower().replace('é', '')}) | {sum(p['lineage'] == l for p in papers)} |")
+             "| Lineage | Files | Institutions |", "| --- | --- | --- |"]
     for l in LINEAGES:
         group = [p for p in papers if p["lineage"] == l]
-        lines += ["", f"## {l}", "", "| ID | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |",
-                  "| --- | --- | --- | --- | --- | --- | --- |"]
+        insts = sorted({p["institution"] for p in group if p.get("institution")})
+        lines.append(f"| [{l}](#{l.lower().replace('é', '')}) | {len(group)} | {cell(', '.join(insts)) or '–'} |")
+    for l in LINEAGES:
+        group = [p for p in papers if p["lineage"] == l]
+        lines += ["", f"## {l}", "", "| ID | Institution | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |",
+                  "| --- | --- | --- | --- | --- | --- | --- | --- |"]
         for p in group:
-            lines.append(f"| {p['id']} | {cell(p.get('title') or '–')} | {cell(p.get('subject') or '')} | {p.get('year_of_study') or ''} | "
+            inst = f"{cell(p['institution'])}<br>{cell(p['institution_bo'])}" if p.get("institution") else ""
+            lines.append(f"| {p['id']} | {inst} | {cell(p.get('title') or '–')} | {cell(p.get('subject') or '')} | {p.get('year_of_study') or ''} | "
                          f"{p.get('exam_year') or ''} | {p['format']} | {cell(p.get('note', ''))} |")
     lines += ["", "Do you know who wrote one of these papers, or can you give us more? "
               "[Write one short line in Discussions](https://github.com/orgs/BuddhistAI/discussions) and a maintainer contacts you privately.", ""]

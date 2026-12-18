@@ -12,179 +12,179 @@ summary: "Every monastic exam paper we hold, by lineage: what text it examines, 
 We hold **132 files** of past exam papers from Tibetan monastic colleges, collected for [BuddhistBench](https://github.com/BuddhistAI/buddhist-bench) (see [Test papers and test sets](README.md)). This page lists each one, so partners can see what we have and what is missing.
 
 - We do not publish the papers or their questions. They stay private until the institution that wrote them gives written permission.
-- We do not name the institution until it agrees to be credited. Institution names are removed from the titles below.
+- **Institution** is the monastery, nunnery or college that set the paper, as written at the top of the paper. Empty means the paper does not show it, or we have not checked yet. Listing a paper here does not mean the institution is a partner: see [Partners](README.md#partners).
 - The list is not checked yet: some files may be copies of others, or not exam papers. *Photos* rows are batches of photos not yet sorted into papers.
 - **Subject** is filled only when the title names the text. Empty cells mean we do not know yet.
 
-| Lineage | Files |
-| --- | --- |
-| [Nyingma](#nyingma) | 27 |
-| [Kagyu](#kagyu) | 59 |
-| [Sakya](#sakya) | 9 |
-| [Geluk](#geluk) | 31 |
-| [Jonang](#jonang) | 5 |
-| [Rimé](#rim) | 1 |
+| Lineage | Files | Institutions |
+| --- | --- | --- |
+| [Nyingma](#nyingma) | 27 | Ngagyur Nyingma Institute (Namdroling), Tsogyal Shedrub Dargyeling nunnery |
+| [Kagyu](#kagyu) | 59 | Bokar Shedra |
+| [Sakya](#sakya) | 9 | Dzongsar Shedra Chökyi Lodrö |
+| [Geluk](#geluk) | 31 | Gaden Shartse Monastic College, Sera Mey Monastic University |
+| [Jonang](#jonang) | 5 | Jonang monastery, Nepal |
+| [Rimé](#rim) | 1 | – |
 
 ## Nyingma
 
-| ID | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
-| --- | --- | --- | --- | --- | --- | --- |
-| BB-001 | སྤྱོད་འཇུག་གི་དྲི་བ། | Bodhicaryāvatāra |  |  | Typed text |  |
-| BB-002 | ཕྱི་ལོ་ ༢༠༢༦ ལོའི་ལོ་རིམ་གཉིས་པའི་ཟླ་རྒྱུགས་ཕྱི་མའི་དྲི་ཤོག |  | Year 2 | 2026 | Typed text |  |
-| BB-003 | མཁས་འཇུག་གི་ཟླ་རྒྱུགས་ཕྱི་མའི་དྲི་ཤོག | Gateway to Knowledge |  |  | Typed text |  |
-| BB-004 | ལོ་འཁོར་རྒྱུགས་ཆེན་མོ་ཐེངས་ ༢༦ པའི་དྲི་ཤོག |  |  |  | Typed text |  |
-| BB-005 | ལོ་འཁོར་རྒྱུགས་སྤྲོད་ཆེན་མོ་ཐེངས ༢༧་པའི་དྲི་ཤོག |  |  |  | Typed text |  |
-| BB-006 | ལོ་རིམ་གཉིས་པ། ཟླ་རྒྱུགས་ཕྱི་མ། མཁས་འཇུག | Gateway to Knowledge | Year 2 |  | Typed text |  |
-| BB-007 | ལོ་རིམ་གཉིས་པ། ཟླ་རྒྱུགས་སྔ་མ། དབུ་མ་རྒྱན། | Madhyamaka | Year 2 |  | Typed text |  |
-| BB-008 | ལོ་རིམ་དང་པོ། ཟླ་རྒྱུགས་ཕྱི་མ། སྡོམ་གསུམ། | Three vows | Year 1 |  | Typed text |  |
-| BB-009 | དབུ་མ་རྒྱན། | Madhyamaka |  |  | Typed text |  |
-| BB-010 | སྤྱོད་འཇུག་ལེའུ་དང་པོའི་དྲི་བ། | Bodhicaryāvatāra |  |  | Typed text |  |
-| BB-022 | དཔལ་སྤྲུལ་སྤྱི་དོན། 1 |  |  |  | Scan (PDF) |  |
-| BB-023 | དཔལ་སྤྲུལ་སྤྱི་དོན། 6 |  |  |  | Scan (PDF) |  |
-| BB-024 | པར་རིས་གཉིས་ཤོག་ངོས་གཉིས། |  |  |  | Scan (PDF) |  |
-| BB-025 | འགྲེལ་བ་དོན་གསལ་། 5 |  |  |  | Scan (PDF) |  |
-| BB-026 | འགྲེལ་བ་དོན་གསལ། 2 |  |  |  | Scan (PDF) |  |
-| BB-027 | འགྲེལ་བ་དོན་གསལ། 6 |  |  |  | Scan (PDF) |  |
-| BB-028 | རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན། | Prajñāpāramitā |  |  | Scan (PDF) |  |
-| BB-029 | ལྟ་གྲུབ་ཤན་འབྱེད་ ༡ | Tenets |  |  | Scan (PDF) |  |
-| BB-030 | ལྟ་གྲུབ་ཤན་འབྱེད་ ༢ | Tenets |  |  | Scan (PDF) |  |
-| BB-031 | ལྟ་གྲུབ་ཤན་འབྱེད་ ༣ | Tenets |  |  | Scan (PDF) |  |
-| BB-032 | ལྟ་གྲུབ་ཤན་འབྱེད་ ༤ | Tenets |  |  | Scan (PDF) |  |
-| BB-033 | ལྟ་གྲུབ་ཤན་འབྱེད་ ༥ | Tenets |  |  | Scan (PDF) |  |
-| BB-034 | ལྟ་གྲུབ་ཤན་འབྱེད་ ༦ | Tenets |  |  | Scan (PDF) |  |
-| BB-035 | ལྟ་གྲུབ་ཤན་འབྱེད་ ༧ | Tenets |  |  | Scan (PDF) |  |
-| BB-036 | སྡོམ་གསུམ | Three vows |  |  | Scan (PDF) |  |
-| BB-037 | སྤྱོད་འཇུག་གི་དྲི་བ། | Bodhicaryāvatāra |  |  | Scan (PDF) |  |
-| BB-038 | – |  |  |  | Photos | 50 photos, not yet sorted into papers |
+| ID | Institution | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BB-001 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | སྤྱོད་འཇུག་གི་དྲི་བ། | Bodhicaryāvatāra |  |  | Typed text |  |
+| BB-002 |  | ཕྱི་ལོ་ ༢༠༢༦ ལོའི་ལོ་རིམ་གཉིས་པའི་ཟླ་རྒྱུགས་ཕྱི་མའི་དྲི་ཤོག |  | Year 2 | 2026 | Typed text |  |
+| BB-003 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | མཁས་འཇུག་གི་ཟླ་རྒྱུགས་ཕྱི་མའི་དྲི་ཤོག | Gateway to Knowledge |  |  | Typed text |  |
+| BB-004 |  | ལོ་འཁོར་རྒྱུགས་ཆེན་མོ་ཐེངས་ ༢༦ པའི་དྲི་ཤོག |  |  |  | Typed text |  |
+| BB-005 | Tsogyal Shedrub Dargyeling nunnery<br>སྔ་འགྱུར་བཙུན་དགོན་མཚོ་རྒྱལ་བཤད་སྒྲུབ་ཐོས་བསམ་དགའ་བའི་ཚལ | ལོ་འཁོར་རྒྱུགས་སྤྲོད་ཆེན་མོ་ཐེངས ༢༧་པའི་དྲི་ཤོག |  |  |  | Typed text |  |
+| BB-006 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | ལོ་རིམ་གཉིས་པ། ཟླ་རྒྱུགས་ཕྱི་མ། མཁས་འཇུག | Gateway to Knowledge | Year 2 |  | Typed text |  |
+| BB-007 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | ལོ་རིམ་གཉིས་པ། ཟླ་རྒྱུགས་སྔ་མ། དབུ་མ་རྒྱན། | Madhyamaka | Year 2 |  | Typed text |  |
+| BB-008 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | ལོ་རིམ་དང་པོ། ཟླ་རྒྱུགས་ཕྱི་མ། སྡོམ་གསུམ། | Three vows | Year 1 |  | Typed text |  |
+| BB-009 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | དབུ་མ་རྒྱན། | Madhyamaka |  |  | Typed text |  |
+| BB-010 |  | སྤྱོད་འཇུག་ལེའུ་དང་པོའི་དྲི་བ། | Bodhicaryāvatāra |  |  | Typed text |  |
+| BB-022 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | དཔལ་སྤྲུལ་སྤྱི་དོན། 1 |  |  |  | Scan (PDF) |  |
+| BB-023 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | དཔལ་སྤྲུལ་སྤྱི་དོན། 6 |  |  |  | Scan (PDF) |  |
+| BB-024 |  | པར་རིས་གཉིས་ཤོག་ངོས་གཉིས། |  |  |  | Scan (PDF) |  |
+| BB-025 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | འགྲེལ་བ་དོན་གསལ་། 5 |  |  |  | Scan (PDF) |  |
+| BB-026 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | འགྲེལ་བ་དོན་གསལ། 2 |  |  |  | Scan (PDF) |  |
+| BB-027 | Ngagyur Nyingma Institute (Namdroling)<br>སྔ་འགྱུར་མཐོ་སློབ་མདོ་སྔགས་རིག་པའི་འབྱུང་གནས་གླིང་ | འགྲེལ་བ་དོན་གསལ། 6 |  |  |  | Scan (PDF) |  |
+| BB-028 |  | རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན། | Prajñāpāramitā |  |  | Scan (PDF) |  |
+| BB-029 |  | ལྟ་གྲུབ་ཤན་འབྱེད་ ༡ | Tenets |  |  | Scan (PDF) |  |
+| BB-030 |  | ལྟ་གྲུབ་ཤན་འབྱེད་ ༢ | Tenets |  |  | Scan (PDF) |  |
+| BB-031 |  | ལྟ་གྲུབ་ཤན་འབྱེད་ ༣ | Tenets |  |  | Scan (PDF) |  |
+| BB-032 |  | ལྟ་གྲུབ་ཤན་འབྱེད་ ༤ | Tenets |  |  | Scan (PDF) |  |
+| BB-033 |  | ལྟ་གྲུབ་ཤན་འབྱེད་ ༥ | Tenets |  |  | Scan (PDF) |  |
+| BB-034 |  | ལྟ་གྲུབ་ཤན་འབྱེད་ ༦ | Tenets |  |  | Scan (PDF) |  |
+| BB-035 |  | ལྟ་གྲུབ་ཤན་འབྱེད་ ༧ | Tenets |  |  | Scan (PDF) |  |
+| BB-036 |  | སྡོམ་གསུམ | Three vows |  |  | Scan (PDF) |  |
+| BB-037 |  | སྤྱོད་འཇུག་གི་དྲི་བ། | Bodhicaryāvatāra |  |  | Scan (PDF) |  |
+| BB-038 |  | – |  |  |  | Photos | 50 photos, not yet sorted into papers |
 
 ## Kagyu
 
-| ID | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
-| --- | --- | --- | --- | --- | --- | --- |
-| BB-011 | གདན་རབས་ |  |  |  | Scan (PDF) |  |
-| BB-012 | དགོངས་གཅིག་དྲི་ཤོག |  |  |  | Scan (PDF) |  |
-| BB-013 | བཀའ་ཕར་གཉིས་པའི་སྦྱང་གཞིའི་དྲི་བ། | Prajñāpāramitā |  |  | Scan (PDF) |  |
-| BB-014 | – |  |  |  | Scan (PDF) | File title names a person; check that it is an exam paper |
-| BB-015 | ཤེར་ཕྱིན་དྲི་ཤོག | Prajñāpāramitā |  |  | Scan (PDF) |  |
-| BB-016 | སྔགས་ཀྱི་དྲི་ཤོག། | Tantra |  |  | Scan (PDF) |  |
-| BB-017 | – |  |  | 2026 | Photos | 22 photos, not yet sorted into papers |
-| BB-018 | – |  |  | 2026 | Photos | 7 photos, not yet sorted into papers |
-| BB-019 | – |  |  | 2026 | Photos | 22 photos, not yet sorted into papers |
-| BB-039 | གདན་རབས་སྨད་ཆ། |  |  |  | Scan (PDF) |  |
-| BB-040 | ཐར་རྒྱན། | Jewel Ornament of Liberation |  |  | Scan (PDF) |  |
-| BB-041 | ཐུན་མོང་བསྡུས་གྲྭ ༡ | Collected Topics |  |  | Scan (PDF) |  |
-| BB-042 | ཐེག་ཆེན་བསྟན་སྙིང་། |  |  |  | Scan (PDF) |  |
-| BB-043 | དགོངས་གཅིག་དང་རྒྱུད་བླ། | Uttaratantra |  |  | Scan (PDF) |  |
-| BB-044 | དགོངས་གཅིག་དྲི་ཤོག |  |  |  | Scan (PDF) |  |
-| BB-045 | དབུ་མ ༢༠༢༦ ལོ་རིམ་དྲུག་པ། | Madhyamaka | Year 6 | 2026 | Scan (PDF) |  |
-| BB-046 | དབུ་མ ༢༠༢༦ ལོ་རིམ་ལྔ་པ། | Madhyamaka | Year 5 | 2026 | Scan (PDF) |  |
-| BB-047 | དབུ་མ་བསྐལ་བཟང་དགའ་སྟོན ༢༠༢༥ ལོ་རིམ་དྲུག་པ། | Madhyamaka | Year 6 | 2025 | Scan (PDF) |  |
-| BB-048 | དབུ་མ་བསྐལ་བཟང་དགའ་སྟོན ༢༠༢༥ ལོ་རིམ་ལྔ་པ། | Madhyamaka | Year 5 | 2025 | Scan (PDF) |  |
-| BB-049 | དབུ་མ་ལ་འཇུག་པ། | Madhyamaka |  |  | Scan (PDF) |  |
-| BB-050 | དབུ་མ་སྐལ་བཟང་དགའ་སྟོན། | Madhyamaka |  |  | Scan (PDF) |  |
-| BB-051 | དུས་འཁོར་ཆོས་འབྱུང་ ༢༠༢༥ ལོ་རིམ་དགུ་པ ༡། | Kālacakra | Year 9 | 2025 | Scan (PDF) |  |
-| BB-052 | དུས་འཁོར་ཆོས་འབྱུང་ ༢༠༢༥ ལོ་རིམ་དགུ་པ ༢། | Kālacakra | Year 9 | 2025 | Scan (PDF) |  |
-| BB-053 | དུས་འཁོར་ཆོས་འབྱུང་ ༢༠༢༥ ལོ་རིམ་བཅུ་པ། | Kālacakra | Year 10 | 2025 | Scan (PDF) |  |
-| BB-054 | དུས་འཁོར་ཆོས་འབྱུང་ ༢༠༢༦ ལོ་རིམ་དགུ་པ། | Kālacakra | Year 9 | 2026 | Scan (PDF) |  |
-| BB-055 | དུས་འཁོར་ཆོས་འབྱུང་ ༢༠༢༦ ལོ་རིམ་བཅུ་པ། | Kālacakra | Year 10 | 2026 | Scan (PDF) |  |
-| BB-056 | དུས་འཁོར་རྡོ་རྗེ་རིན་པོ་ཆེའི་ཕྲ་ཚོམ། | Kālacakra |  |  | Scan (PDF) |  |
-| BB-057 | དྭགས་པོ་ཐར་རྒྱན། | Jewel Ornament of Liberation |  |  | Scan (PDF) |  |
-| BB-058 | བཀའ་ཕར་གཉིས་པའི་སྦྱང་གཞིའི་དྲི་བ། | Prajñāpāramitā |  |  | Scan (PDF) |  |
-| BB-059 | བཤེས་སྤྲིང། | Letter to a Friend |  |  | Scan (PDF) |  |
-| BB-060 | བསེ་བསྡུས་གྲྭ | Collected Topics |  |  | Scan (PDF) |  |
-| BB-061 | མངོན་པ་མཛོད། | Abhidharma |  |  | Scan (PDF) |  |
-| BB-062 | མཛོད་གཞོན་ནུ་རྣམ་རོལ། | Abhidharma |  |  | Scan (PDF) |  |
-| BB-063 | མཛོད་འགྲེལ་གཞོན་ནུ་རྣམ་རོལ། | Abhidharma |  |  | Scan (PDF) |  |
-| BB-064 | འདུལ་ཊཱིཀ་ཉི་མའི་དཀྱིལ་འཁོར། | Vinaya |  |  | Scan (PDF) |  |
-| BB-065 | འདུལ་ཊིཀ་ཉི་མའི་དཀྱིལ་འཁོར། | Vinaya |  |  | Scan (PDF) |  |
-| BB-066 | འདུལ་བ ༢༠༢༦ ལོ་རིམ་དགུ་པ། | Vinaya | Year 9 | 2026 | Scan (PDF) |  |
-| BB-067 | འདུལ་བ ༢༠༢༦ ལོ་རིམ་བཅུ་པ། | Vinaya | Year 10 | 2026 | Scan (PDF) |  |
-| BB-068 | རང་དོན་ལེའུ། |  |  |  | Scan (PDF) |  |
-| BB-069 | རྒྱུད་བླ་མ ༢༠༢༥ ལོ་རིམ་བརྒྱད་པ། | Uttaratantra | Year 8 | 2025 | Scan (PDF) |  |
-| BB-070 | རྒྱུད་བླ་མ ༢༠༢༦ ལོ་རིམ་བདུན་པ། | Uttaratantra | Year 7 | 2026 | Scan (PDF) |  |
-| BB-071 | རྟགས་རིགས | Logic |  |  | Scan (PDF) |  |
-| BB-072 | ལོ་འཁོར་རྒྱུགས་སྤྲོད། རིགས་ལམ། ༡ | Logic |  |  | Scan (PDF) |  |
-| BB-073 | ཤེར་ཕྱིན ༢༠༢༦ ལོ་རིམ་གཉིས་པ། | Prajñāpāramitā | Year 2 | 2026 | Scan (PDF) |  |
-| BB-074 | ཤེར་ཕྱིན ༢༠༢༦ ལོ་རིམ་གསུམ་པ། | Prajñāpāramitā | Year 3 | 2026 | Scan (PDF) |  |
-| BB-075 | ཤེར་ཕྱིན ༢༠༢༦ ལོ་རིམ་དང་པོ། | Prajñāpāramitā | Year 1 | 2026 | Scan (PDF) |  |
-| BB-076 | ཤེར་ཕྱིན་ངལ་གསོ ༢༠༢༥ ལོ་རིམ་གསུམ་པ། | Prajñāpāramitā | Year 3 | 2025 | Scan (PDF) |  |
-| BB-077 | ཤེར་ཕྱིན་ངལ་གསོ ༢༠༢༦ ལོ་རིམ་བཞི་པ། | Prajñāpāramitā | Year 4 | 2026 | Scan (PDF) |  |
-| BB-078 | ཤེར་ཕྱིན་རྒྱ་གཞུང་། | Prajñāpāramitā |  |  | Scan (PDF) |  |
-| BB-079 | ཤེར་འགྲེལ་ངལ་གསོ ༢༠༢༥ ལོ་རིམ་གཉིས་པ། | Prajñāpāramitā | Year 2 | 2025 | Scan (PDF) |  |
-| BB-080 | ཤེར་འགྲེལ་ངལ་གསོ ༢༠༢༥ ལོ་རིམ་དང་པོ། | Prajñāpāramitā | Year 1 | 2025 | Scan (PDF) |  |
-| BB-081 | སྔགས་ཀྱི་སྤྱི་དོན་ནོར་བུའི་འོད་ཟེར ༢༠༢༦ སྔགས་རིམ་གཉིས་པ། | Tantra | Tantra year 2 | 2026 | Scan (PDF) |  |
-| BB-082 | སྔགས་ཀྱི་སྤྱི་དོན་ནོར་བུའི་འོད་ཟེར ༢༠༢༦ སྔགས་རིམ་གསུམ་པ། | Tantra | Tantra year 3 | 2026 | Scan (PDF) |  |
-| BB-083 | སྔགས་ཀྱི་སྤྱི་དོན་ནོར་བུའི་འོད་ཟེར ༢༠༢༦ སྔགས་རིམ་དང་པོ། | Tantra | Tantra year 1 | 2026 | Scan (PDF) |  |
-| BB-084 | སྔགས་ཀྱི་སྤྱི་དོན། | Tantra |  |  | Scan (PDF) |  |
-| BB-085 | སྤྱོད་འཇུག ༢༠༢༥ ལོ་རིམ་དྲུག་པ། | Bodhicaryāvatāra | Year 6 | 2025 | Scan (PDF) |  |
-| BB-086 | སྤྱོད་འཇུག ༢༠༢༥ ལོ་རིམ་ལྔ་པ། | Bodhicaryāvatāra | Year 5 | 2025 | Scan (PDF) |  |
-| BB-087 | སྤྱོད་འཇུག ༢༠༢༦ ལོ་རིམ་ལྔ་པ། | Bodhicaryāvatāra | Year 5 | 2026 | Scan (PDF) |  |
-| BB-088 | – |  |  |  | Photos | 2 photos, not yet sorted into papers |
+| ID | Institution | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BB-011 |  | གདན་རབས་ |  |  |  | Scan (PDF) |  |
+| BB-012 |  | དགོངས་གཅིག་དྲི་ཤོག |  |  |  | Scan (PDF) |  |
+| BB-013 |  | བཀའ་ཕར་གཉིས་པའི་སྦྱང་གཞིའི་དྲི་བ། | Prajñāpāramitā |  |  | Scan (PDF) |  |
+| BB-014 |  | – |  |  |  | Scan (PDF) | File title names a person; check that it is an exam paper |
+| BB-015 |  | ཤེར་ཕྱིན་དྲི་ཤོག | Prajñāpāramitā |  |  | Scan (PDF) |  |
+| BB-016 |  | སྔགས་ཀྱི་དྲི་ཤོག། | Tantra |  |  | Scan (PDF) |  |
+| BB-017 |  | – |  |  | 2026 | Photos | 22 photos, not yet sorted into papers |
+| BB-018 |  | – |  |  | 2026 | Photos | 7 photos, not yet sorted into papers |
+| BB-019 |  | – |  |  | 2026 | Photos | 22 photos, not yet sorted into papers |
+| BB-039 |  | གདན་རབས་སྨད་ཆ། |  |  |  | Scan (PDF) |  |
+| BB-040 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | ཐར་རྒྱན། | Jewel Ornament of Liberation |  |  | Scan (PDF) |  |
+| BB-041 |  | ཐུན་མོང་བསྡུས་གྲྭ ༡ | Collected Topics |  |  | Scan (PDF) |  |
+| BB-042 |  | ཐེག་ཆེན་བསྟན་སྙིང་། |  |  |  | Scan (PDF) |  |
+| BB-043 |  | དགོངས་གཅིག་དང་རྒྱུད་བླ། | Uttaratantra |  |  | Scan (PDF) |  |
+| BB-044 |  | དགོངས་གཅིག་དྲི་ཤོག |  |  |  | Scan (PDF) |  |
+| BB-045 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དབུ་མ ༢༠༢༦ ལོ་རིམ་དྲུག་པ། | Madhyamaka | Year 6 | 2026 | Scan (PDF) |  |
+| BB-046 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དབུ་མ ༢༠༢༦ ལོ་རིམ་ལྔ་པ། | Madhyamaka | Year 5 | 2026 | Scan (PDF) |  |
+| BB-047 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དབུ་མ་བསྐལ་བཟང་དགའ་སྟོན ༢༠༢༥ ལོ་རིམ་དྲུག་པ། | Madhyamaka | Year 6 | 2025 | Scan (PDF) |  |
+| BB-048 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དབུ་མ་བསྐལ་བཟང་དགའ་སྟོན ༢༠༢༥ ལོ་རིམ་ལྔ་པ། | Madhyamaka | Year 5 | 2025 | Scan (PDF) |  |
+| BB-049 |  | དབུ་མ་ལ་འཇུག་པ། | Madhyamaka |  |  | Scan (PDF) |  |
+| BB-050 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དབུ་མ་སྐལ་བཟང་དགའ་སྟོན། | Madhyamaka |  |  | Scan (PDF) |  |
+| BB-051 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དུས་འཁོར་ཆོས་འབྱུང་ ༢༠༢༥ ལོ་རིམ་དགུ་པ ༡། | Kālacakra | Year 9 | 2025 | Scan (PDF) |  |
+| BB-052 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དུས་འཁོར་ཆོས་འབྱུང་ ༢༠༢༥ ལོ་རིམ་དགུ་པ ༢། | Kālacakra | Year 9 | 2025 | Scan (PDF) |  |
+| BB-053 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དུས་འཁོར་ཆོས་འབྱུང་ ༢༠༢༥ ལོ་རིམ་བཅུ་པ། | Kālacakra | Year 10 | 2025 | Scan (PDF) |  |
+| BB-054 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དུས་འཁོར་ཆོས་འབྱུང་ ༢༠༢༦ ལོ་རིམ་དགུ་པ། | Kālacakra | Year 9 | 2026 | Scan (PDF) |  |
+| BB-055 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དུས་འཁོར་ཆོས་འབྱུང་ ༢༠༢༦ ལོ་རིམ་བཅུ་པ། | Kālacakra | Year 10 | 2026 | Scan (PDF) |  |
+| BB-056 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དུས་འཁོར་རྡོ་རྗེ་རིན་པོ་ཆེའི་ཕྲ་ཚོམ། | Kālacakra |  |  | Scan (PDF) |  |
+| BB-057 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | དྭགས་པོ་ཐར་རྒྱན། | Jewel Ornament of Liberation |  |  | Scan (PDF) |  |
+| BB-058 |  | བཀའ་ཕར་གཉིས་པའི་སྦྱང་གཞིའི་དྲི་བ། | Prajñāpāramitā |  |  | Scan (PDF) |  |
+| BB-059 |  | བཤེས་སྤྲིང། | Letter to a Friend |  |  | Scan (PDF) |  |
+| BB-060 |  | བསེ་བསྡུས་གྲྭ | Collected Topics |  |  | Scan (PDF) |  |
+| BB-061 |  | མངོན་པ་མཛོད། | Abhidharma |  |  | Scan (PDF) |  |
+| BB-062 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | མཛོད་གཞོན་ནུ་རྣམ་རོལ། | Abhidharma |  |  | Scan (PDF) |  |
+| BB-063 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | མཛོད་འགྲེལ་གཞོན་ནུ་རྣམ་རོལ། | Abhidharma |  |  | Scan (PDF) |  |
+| BB-064 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | འདུལ་ཊཱིཀ་ཉི་མའི་དཀྱིལ་འཁོར། | Vinaya |  |  | Scan (PDF) |  |
+| BB-065 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | འདུལ་ཊིཀ་ཉི་མའི་དཀྱིལ་འཁོར། | Vinaya |  |  | Scan (PDF) |  |
+| BB-066 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | འདུལ་བ ༢༠༢༦ ལོ་རིམ་དགུ་པ། | Vinaya | Year 9 | 2026 | Scan (PDF) |  |
+| BB-067 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | འདུལ་བ ༢༠༢༦ ལོ་རིམ་བཅུ་པ། | Vinaya | Year 10 | 2026 | Scan (PDF) |  |
+| BB-068 |  | རང་དོན་ལེའུ། |  |  |  | Scan (PDF) |  |
+| BB-069 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | རྒྱུད་བླ་མ ༢༠༢༥ ལོ་རིམ་བརྒྱད་པ། | Uttaratantra | Year 8 | 2025 | Scan (PDF) |  |
+| BB-070 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | རྒྱུད་བླ་མ ༢༠༢༦ ལོ་རིམ་བདུན་པ། | Uttaratantra | Year 7 | 2026 | Scan (PDF) |  |
+| BB-071 |  | རྟགས་རིགས | Logic |  |  | Scan (PDF) |  |
+| BB-072 |  | ལོ་འཁོར་རྒྱུགས་སྤྲོད། རིགས་ལམ། ༡ | Logic |  |  | Scan (PDF) |  |
+| BB-073 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | ཤེར་ཕྱིན ༢༠༢༦ ལོ་རིམ་གཉིས་པ། | Prajñāpāramitā | Year 2 | 2026 | Scan (PDF) |  |
+| BB-074 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | ཤེར་ཕྱིན ༢༠༢༦ ལོ་རིམ་གསུམ་པ། | Prajñāpāramitā | Year 3 | 2026 | Scan (PDF) |  |
+| BB-075 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | ཤེར་ཕྱིན ༢༠༢༦ ལོ་རིམ་དང་པོ། | Prajñāpāramitā | Year 1 | 2026 | Scan (PDF) |  |
+| BB-076 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | ཤེར་ཕྱིན་ངལ་གསོ ༢༠༢༥ ལོ་རིམ་གསུམ་པ། | Prajñāpāramitā | Year 3 | 2025 | Scan (PDF) |  |
+| BB-077 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | ཤེར་ཕྱིན་ངལ་གསོ ༢༠༢༦ ལོ་རིམ་བཞི་པ། | Prajñāpāramitā | Year 4 | 2026 | Scan (PDF) |  |
+| BB-078 |  | ཤེར་ཕྱིན་རྒྱ་གཞུང་། | Prajñāpāramitā |  |  | Scan (PDF) |  |
+| BB-079 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | ཤེར་འགྲེལ་ངལ་གསོ ༢༠༢༥ ལོ་རིམ་གཉིས་པ། | Prajñāpāramitā | Year 2 | 2025 | Scan (PDF) |  |
+| BB-080 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | ཤེར་འགྲེལ་ངལ་གསོ ༢༠༢༥ ལོ་རིམ་དང་པོ། | Prajñāpāramitā | Year 1 | 2025 | Scan (PDF) |  |
+| BB-081 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | སྔགས་ཀྱི་སྤྱི་དོན་ནོར་བུའི་འོད་ཟེར ༢༠༢༦ སྔགས་རིམ་གཉིས་པ། | Tantra | Tantra year 2 | 2026 | Scan (PDF) |  |
+| BB-082 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | སྔགས་ཀྱི་སྤྱི་དོན་ནོར་བུའི་འོད་ཟེར ༢༠༢༦ སྔགས་རིམ་གསུམ་པ། | Tantra | Tantra year 3 | 2026 | Scan (PDF) |  |
+| BB-083 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | སྔགས་ཀྱི་སྤྱི་དོན་ནོར་བུའི་འོད་ཟེར ༢༠༢༦ སྔགས་རིམ་དང་པོ། | Tantra | Tantra year 1 | 2026 | Scan (PDF) |  |
+| BB-084 |  | སྔགས་ཀྱི་སྤྱི་དོན། | Tantra |  |  | Scan (PDF) |  |
+| BB-085 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | སྤྱོད་འཇུག ༢༠༢༥ ལོ་རིམ་དྲུག་པ། | Bodhicaryāvatāra | Year 6 | 2025 | Scan (PDF) |  |
+| BB-086 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | སྤྱོད་འཇུག ༢༠༢༥ ལོ་རིམ་ལྔ་པ། | Bodhicaryāvatāra | Year 5 | 2025 | Scan (PDF) |  |
+| BB-087 | Bokar Shedra<br>ལོར་འབོ་དཀར་བཤད་གྲྭ་ནང་བསྟན་གཙུག་ལག་སློབ་གཉེར་ཁང་འོད་འབར་འཆི་མེད་གླིང་ | སྤྱོད་འཇུག ༢༠༢༦ ལོ་རིམ་ལྔ་པ། | Bodhicaryāvatāra | Year 5 | 2026 | Scan (PDF) |  |
+| BB-088 |  | – |  |  |  | Photos | 2 photos, not yet sorted into papers |
 
 ## Sakya
 
-| ID | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
-| --- | --- | --- | --- | --- | --- | --- |
-| BB-089 | དབུ་མ་འཇུག་པ ༢༠༢༣ ལོ་རིམ་གཉིས་པ། | Madhyamaka | Year 2 | 2023 | Scan (PDF) |  |
-| BB-090 | དབུ་མ་རྒྱན ༢༠༢༣ སློབ་དཔོན་ལོ་རིམ་དང་པོ། | Madhyamaka | Lopön year 1 | 2023 | Scan (PDF) |  |
-| BB-091 | མངོན་པ་མཛོད ༢༠༢༣ ལོ་རིམ་ལྔ་པ། | Abhidharma | Year 5 | 2023 | Scan (PDF) |  |
-| BB-092 | མདོ་སྡེ་རྒྱན ༢༠༢༣ ལོ་རིམ་དང་པོ། | Ornament of the Sūtras | Year 1 | 2023 | Scan (PDF) |  |
-| BB-093 | ཚད་མ་རིགས་གཏེར ༢༠༢༣ ལོ་རིམ་གསུམ་པ། | Pramāṇa | Year 3 | 2023 | Scan (PDF) |  |
-| BB-094 | ཚད་མ་རྣམ་འགྲེལ ༢༠༢༣ ལོ་རིམ་བཞི་པ། | Pramāṇa | Year 4 | 2023 | Scan (PDF) |  |
-| BB-095 | འདུལ་བ ༢༠༢༣ བསྟན་བཅོས་ལོ་རིམ་གཉིས་པ། | Vinaya | Treatise year 2 | 2023 | Scan (PDF) |  |
-| BB-096 | རྒྱུད་བླ་མ་སོགས ༢༠༢༣ དམིགས་བསལ། | Uttaratantra |  | 2023 | Scan (PDF) |  |
-| BB-097 | སྡོམ་གསུམ ༢༠༢༣ བསྟན་བཅོས་ལོ་རིམ་གསུམ་པ། | Three vows | Treatise year 3 | 2023 | Scan (PDF) |  |
+| ID | Institution | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BB-089 | Dzongsar Shedra Chökyi Lodrö<br>དཔལ་རྫོང་སར་བཤད་གྲྭ་ཆོས་ཀྱི་བློ་གྲོས | དབུ་མ་འཇུག་པ ༢༠༢༣ ལོ་རིམ་གཉིས་པ། | Madhyamaka | Year 2 | 2023 | Scan (PDF) |  |
+| BB-090 | Dzongsar Shedra Chökyi Lodrö<br>དཔལ་རྫོང་སར་བཤད་གྲྭ་ཆོས་ཀྱི་བློ་གྲོས | དབུ་མ་རྒྱན ༢༠༢༣ སློབ་དཔོན་ལོ་རིམ་དང་པོ། | Madhyamaka | Lopön year 1 | 2023 | Scan (PDF) |  |
+| BB-091 | Dzongsar Shedra Chökyi Lodrö<br>དཔལ་རྫོང་སར་བཤད་གྲྭ་ཆོས་ཀྱི་བློ་གྲོས | མངོན་པ་མཛོད ༢༠༢༣ ལོ་རིམ་ལྔ་པ། | Abhidharma | Year 5 | 2023 | Scan (PDF) |  |
+| BB-092 | Dzongsar Shedra Chökyi Lodrö<br>དཔལ་རྫོང་སར་བཤད་གྲྭ་ཆོས་ཀྱི་བློ་གྲོས | མདོ་སྡེ་རྒྱན ༢༠༢༣ ལོ་རིམ་དང་པོ། | Ornament of the Sūtras | Year 1 | 2023 | Scan (PDF) |  |
+| BB-093 | Dzongsar Shedra Chökyi Lodrö<br>དཔལ་རྫོང་སར་བཤད་གྲྭ་ཆོས་ཀྱི་བློ་གྲོས | ཚད་མ་རིགས་གཏེར ༢༠༢༣ ལོ་རིམ་གསུམ་པ། | Pramāṇa | Year 3 | 2023 | Scan (PDF) |  |
+| BB-094 | Dzongsar Shedra Chökyi Lodrö<br>དཔལ་རྫོང་སར་བཤད་གྲྭ་ཆོས་ཀྱི་བློ་གྲོས | ཚད་མ་རྣམ་འགྲེལ ༢༠༢༣ ལོ་རིམ་བཞི་པ། | Pramāṇa | Year 4 | 2023 | Scan (PDF) |  |
+| BB-095 | Dzongsar Shedra Chökyi Lodrö<br>དཔལ་རྫོང་སར་བཤད་གྲྭ་ཆོས་ཀྱི་བློ་གྲོས | འདུལ་བ ༢༠༢༣ བསྟན་བཅོས་ལོ་རིམ་གཉིས་པ། | Vinaya | Treatise year 2 | 2023 | Scan (PDF) |  |
+| BB-096 | Dzongsar Shedra Chökyi Lodrö<br>དཔལ་རྫོང་སར་བཤད་གྲྭ་ཆོས་ཀྱི་བློ་གྲོས | རྒྱུད་བླ་མ་སོགས ༢༠༢༣ དམིགས་བསལ། | Uttaratantra |  | 2023 | Scan (PDF) |  |
+| BB-097 | Dzongsar Shedra Chökyi Lodrö<br>དཔལ་རྫོང་སར་བཤད་གྲྭ་ཆོས་ཀྱི་བློ་གྲོས | སྡོམ་གསུམ ༢༠༢༣ བསྟན་བཅོས་ལོ་རིམ་གསུམ་པ། | Three vows | Treatise year 3 | 2023 | Scan (PDF) |  |
 
 ## Geluk
 
-| ID | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
-| --- | --- | --- | --- | --- | --- | --- |
-| BB-098 | 2019 རྣམ་བཤད་སྙིང་པོ་རྒྱན་གྱི་དྲི་བ། | Prajñāpāramitā |  | 2019 | Scan (PDF) |  |
-| BB-099 | Class 12 Spriture |  | Class 12 |  | Scan (PDF) |  |
-| BB-100 | ༄༅།། ཐག་རྐྱེན་ཐག་འབྲས་ཀྱི་ཟིན་བྲིས། |  |  |  | Scan (PDF) |  |
-| BB-101 | ༡༠ རྣམ་འགྲེལ་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། | Pramāṇa |  |  | Scan (PDF) |  |
-| BB-102 | ༡༡ གཞུང་གསར་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། |  |  |  | Scan (PDF) |  |
-| BB-103 | ༡༥ སྐབས་རྙིང་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། |  |  |  | Scan (PDF) |  |
-| BB-104 | ༡༨ དབུ་མ་འཛིན་གྲྭ་གསུམ་གྱི་མཚན་ཉིནདྲི་ལན། | Madhyamaka |  |  | Scan (PDF) |  |
-| BB-105 | ༡༨ དབུ་མ་ལོ་རིམ་གསུམ་པའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ཤོག | Madhyamaka | Year 3 |  | Scan (PDF) |  |
-| BB-106 | ༢༡ འདུལ་བ་གཞི་སྟོད་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། | Vinaya |  |  | Scan (PDF) |  |
-| BB-107 | ༢༢ འདུལ་བ་གཞི་སྨད་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། | Vinaya |  |  | Scan (PDF) |  |
-| BB-108 | གཞུང་རྙིང་འཛིན་གྲྭའི་མཚན་ཉིད་དྲི་ལན། |  |  |  | Scan (PDF) |  |
-| BB-109 | ཐག་རྐྱེན་ཐག་འབྲས་ཀྱི་སྡོམ། |  |  |  | Scan (PDF) |  |
-| BB-110 | དགེ་ལུགས་པའི་གྲབ་མཐའ་བྱུང་ཚུལ་སྐབས་ཀྱི་དྲི་བ་དང་ལན་ཕྱོགས་སྒྲིགས། |  |  |  | Scan (PDF) |  |
-| BB-111 | དབུ་མ་ལོ་རིམ་གཉིས་པའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། | Madhyamaka | Year 2 |  | Scan (PDF) |  |
-| BB-112 | དྲང་ངེས་དྲི་ལན།་2019 2 | Interpretable and definitive meaning |  | 2019 | Scan (PDF) |  |
-| BB-113 | ཕར་ཕྱིན་གཉིས་པའི་དྲི་བ་དྲི་ལན། ༢༠༢༢ | Prajñāpāramitā |  | 2022 | Scan (PDF) |  |
-| BB-114 | བཀའ་གཉིས་དབུ་མའི་དྲི་ལན་ཕྱོགས་བསྒྲིགས། ༢༠༢༢ | Madhyamaka |  | 2022 | Scan (PDF) |  |
-| BB-115 | བཀའ་གཉིས་རྣམ་འགྲེལ་༢༠༢༢ | Pramāṇa |  | 2022 | Scan (PDF) |  |
-| BB-116 | མཛོད་ཀྱི་སྐོར་རྟགས་གསལ། | Abhidharma |  |  | Scan (PDF) |  |
-| BB-117 | མཛོད་དྲི་ལན། | Abhidharma |  |  | Scan (PDF) |  |
-| BB-118 | མཛོད་སྟོད་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། | Abhidharma |  |  | Scan (PDF) |  |
-| BB-119 | མཛོད་སྨད་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན་དང་པོ་དང་གཉིས་པ། | Abhidharma |  |  | Scan (PDF) |  |
-| BB-120 | རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན། | Prajñāpāramitā |  |  | Scan (PDF) |  |
-| BB-121 | རྣམ་འགྲེལ་ལེའུ་དང་པོའི་དྲིས་ལན། | Pramāṇa |  |  | Scan (PDF) |  |
-| BB-122 | ལྔ་ཕྲུགས་ཉེར་གཅིག་གི་རེའུ་མིག |  |  |  | Scan (PDF) |  |
-| BB-123 | སློན་དཔོན་དང་པོ། མཛོད། | Abhidharma |  |  | Scan (PDF) |  |
-| BB-124 | སློབ་དཔོན་དང་པོ། དབུ་མ། | Madhyamaka | Lopön year 1 |  | Scan (PDF) |  |
-| BB-125 | སློབ་དཔོན་དང་པོ། ཕར་ཕྱིན་གཉིས་པ། | Prajñāpāramitā | Lopön year 1 |  | Scan (PDF) |  |
-| BB-126 | སློབ་དཔོན་དང་པོ། ཕར་ཕྱིན་དང་པོ། | Prajñāpāramitā | Lopön year 1 |  | Scan (PDF) |  |
-| BB-127 | སློབ་དཔོན་དང་པོ། འདུལ་བ། | Vinaya | Lopön year 1 |  | Scan (PDF) |  |
-| BB-128 | – |  |  |  | Scan (PDF) | File named 'blank'; check its content |
+| ID | Institution | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BB-098 |  | 2019 རྣམ་བཤད་སྙིང་པོ་རྒྱན་གྱི་དྲི་བ། | Prajñāpāramitā |  | 2019 | Scan (PDF) |  |
+| BB-099 |  | Class 12 Spriture |  | Class 12 |  | Scan (PDF) |  |
+| BB-100 |  | ༄༅།། ཐག་རྐྱེན་ཐག་འབྲས་ཀྱི་ཟིན་བྲིས། |  |  |  | Scan (PDF) |  |
+| BB-101 |  | ༡༠ རྣམ་འགྲེལ་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། | Pramāṇa |  |  | Scan (PDF) |  |
+| BB-102 | Gaden Shartse Monastic College<br>དགའ་ལྡན་ཤར་རྩེ་ཐོས་བསམ་ནོར་གླིང་སློབ་གྲྭ | ༡༡ གཞུང་གསར་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། |  |  |  | Scan (PDF) |  |
+| BB-103 |  | ༡༥ སྐབས་རྙིང་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། |  |  |  | Scan (PDF) |  |
+| BB-104 |  | ༡༨ དབུ་མ་འཛིན་གྲྭ་གསུམ་གྱི་མཚན་ཉིནདྲི་ལན། | Madhyamaka |  |  | Scan (PDF) |  |
+| BB-105 |  | ༡༨ དབུ་མ་ལོ་རིམ་གསུམ་པའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ཤོག | Madhyamaka | Year 3 |  | Scan (PDF) |  |
+| BB-106 | Gaden Shartse Monastic College<br>དགའ་ལྡན་ཤར་རྩེ་ཐོས་བསམ་ནོར་གླིང་སློབ་གྲྭ | ༢༡ འདུལ་བ་གཞི་སྟོད་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། | Vinaya |  |  | Scan (PDF) |  |
+| BB-107 | Gaden Shartse Monastic College<br>དགའ་ལྡན་ཤར་རྩེ་ཐོས་བསམ་ནོར་གླིང་སློབ་གྲྭ | ༢༢ འདུལ་བ་གཞི་སྨད་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། | Vinaya |  |  | Scan (PDF) |  |
+| BB-108 | Gaden Shartse Monastic College<br>དགའ་ལྡན་ཤར་རྩེ་ཐོས་བསམ་ནོར་གླིང་སློབ་གྲྭ | གཞུང་རྙིང་འཛིན་གྲྭའི་མཚན་ཉིད་དྲི་ལན། |  |  |  | Scan (PDF) |  |
+| BB-109 |  | ཐག་རྐྱེན་ཐག་འབྲས་ཀྱི་སྡོམ། |  |  |  | Scan (PDF) |  |
+| BB-110 |  | དགེ་ལུགས་པའི་གྲབ་མཐའ་བྱུང་ཚུལ་སྐབས་ཀྱི་དྲི་བ་དང་ལན་ཕྱོགས་སྒྲིགས། |  |  |  | Scan (PDF) |  |
+| BB-111 | Gaden Shartse Monastic College<br>དགའ་ལྡན་ཤར་རྩེ་ཐོས་བསམ་ནོར་གླིང་སློབ་གྲྭ | དབུ་མ་ལོ་རིམ་གཉིས་པའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། | Madhyamaka | Year 2 |  | Scan (PDF) |  |
+| BB-112 |  | དྲང་ངེས་དྲི་ལན།་2019 2 | Interpretable and definitive meaning |  | 2019 | Scan (PDF) |  |
+| BB-113 | Sera Mey Monastic University<br>སེར་སྨད | ཕར་ཕྱིན་གཉིས་པའི་དྲི་བ་དྲི་ལན། ༢༠༢༢ | Prajñāpāramitā |  | 2022 | Scan (PDF) |  |
+| BB-114 | Sera Mey Monastic University<br>སེར་སྨད | བཀའ་གཉིས་དབུ་མའི་དྲི་ལན་ཕྱོགས་བསྒྲིགས། ༢༠༢༢ | Madhyamaka |  | 2022 | Scan (PDF) |  |
+| BB-115 | Sera Mey Monastic University<br>སེར་སྨད | བཀའ་གཉིས་རྣམ་འགྲེལ་༢༠༢༢ | Pramāṇa |  | 2022 | Scan (PDF) |  |
+| BB-116 |  | མཛོད་ཀྱི་སྐོར་རྟགས་གསལ། | Abhidharma |  |  | Scan (PDF) |  |
+| BB-117 |  | མཛོད་དྲི་ལན། | Abhidharma |  |  | Scan (PDF) |  |
+| BB-118 | Gaden Shartse Monastic College<br>དགའ་ལྡན་ཤར་རྩེ་ཐོས་བསམ་ནོར་གླིང་སློབ་གྲྭ | མཛོད་སྟོད་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན། | Abhidharma |  |  | Scan (PDF) |  |
+| BB-119 | Gaden Shartse Monastic College<br>དགའ་ལྡན་ཤར་རྩེ་ཐོས་བསམ་ནོར་གླིང་སློབ་གྲྭ | མཛོད་སྨད་འཛིན་གྲྭའི་མཚན་ཉིད་གཏན་འབེབས་དྲི་ལན་དང་པོ་དང་གཉིས་པ། | Abhidharma |  |  | Scan (PDF) |  |
+| BB-120 |  | རྣམ་བཤད་སྙིང་པོའི་རྒྱན་གྱི་དྲི་ལན། | Prajñāpāramitā |  |  | Scan (PDF) |  |
+| BB-121 |  | རྣམ་འགྲེལ་ལེའུ་དང་པོའི་དྲིས་ལན། | Pramāṇa |  |  | Scan (PDF) |  |
+| BB-122 |  | ལྔ་ཕྲུགས་ཉེར་གཅིག་གི་རེའུ་མིག |  |  |  | Scan (PDF) |  |
+| BB-123 | Sera Mey Monastic University<br>སེར་སྨད | སློན་དཔོན་དང་པོ། མཛོད། | Abhidharma |  |  | Scan (PDF) |  |
+| BB-124 | Sera Mey Monastic University<br>སེར་སྨད | སློབ་དཔོན་དང་པོ། དབུ་མ། | Madhyamaka | Lopön year 1 |  | Scan (PDF) |  |
+| BB-125 | Sera Mey Monastic University<br>སེར་སྨད | སློབ་དཔོན་དང་པོ། ཕར་ཕྱིན་གཉིས་པ། | Prajñāpāramitā | Lopön year 1 |  | Scan (PDF) |  |
+| BB-126 | Sera Mey Monastic University<br>སེར་སྨད | སློབ་དཔོན་དང་པོ། ཕར་ཕྱིན་དང་པོ། | Prajñāpāramitā | Lopön year 1 |  | Scan (PDF) |  |
+| BB-127 | Sera Mey Monastic University<br>སེར་སྨད | སློབ་དཔོན་དང་པོ། འདུལ་བ། | Vinaya | Lopön year 1 |  | Scan (PDF) |  |
+| BB-128 |  | – |  |  |  | Scan (PDF) | File named 'blank'; check its content |
 
 ## Jonang
 
-| ID | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
-| --- | --- | --- | --- | --- | --- | --- |
-| BB-020 | 10 དྲིས་ལན། |  |  |  | Book (EPUB) | Question-and-answer book; check that it is an exam paper |
-| BB-021 | 9 དྲིས་ལན། |  |  |  | Book (EPUB) | Question-and-answer book; check that it is an exam paper |
-| BB-129 | དབུ་མ་འཛིན་གྲྭའི་དངོས་གཞི། དྲི་བ། | Madhyamaka |  |  | Scan (PDF) |  |
-| BB-130 | ཕར་ཕྱིན་ལོ་རིམ་གཉིས་པའི་འཛིན་གྲྭའི་དངོས་གཞི། དྲི་བ། | Prajñāpāramitā | Year 2 |  | Scan (PDF) |  |
-| BB-131 | ཕར་ཕྱིན་ལོ་རིམ་བཞི་པའི་འཛིན་གྲྭའི་དངོས་གཞི། དྲི་བ། | Prajñāpāramitā | Year 4 |  | Scan (PDF) |  |
+| ID | Institution | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BB-020 |  | 10 དྲིས་ལན། |  |  |  | Book (EPUB) | Question-and-answer book; check that it is an exam paper |
+| BB-021 |  | 9 དྲིས་ལན། |  |  |  | Book (EPUB) | Question-and-answer book; check that it is an exam paper |
+| BB-129 | Jonang monastery, Nepal<br>བལ་ཡུལ་ཇོ་ནང་དགོན་ངེས་དོན་རྟག་བརྟན་བཤད་སྒྲུབ་ཆོས་འཁོར་གླིང་ | དབུ་མ་འཛིན་གྲྭའི་དངོས་གཞི། དྲི་བ། | Madhyamaka |  |  | Scan (PDF) |  |
+| BB-130 | Jonang monastery, Nepal<br>བལ་ཡུལ་ཇོ་ནང་དགོན་ངེས་དོན་རྟག་བརྟན་བཤད་སྒྲུབ་ཆོས་འཁོར་གླིང་ | ཕར་ཕྱིན་ལོ་རིམ་གཉིས་པའི་འཛིན་གྲྭའི་དངོས་གཞི། དྲི་བ། | Prajñāpāramitā | Year 2 |  | Scan (PDF) |  |
+| BB-131 | Jonang monastery, Nepal<br>བལ་ཡུལ་ཇོ་ནང་དགོན་ངེས་དོན་རྟག་བརྟན་བཤད་སྒྲུབ་ཆོས་འཁོར་གླིང་ | ཕར་ཕྱིན་ལོ་རིམ་བཞི་པའི་འཛིན་གྲྭའི་དངོས་གཞི། དྲི་བ། | Prajñāpāramitā | Year 4 |  | Scan (PDF) |  |
 
 ## Rimé
 
-| ID | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
-| --- | --- | --- | --- | --- | --- | --- |
-| BB-132 | – |  |  |  | Photos | 9 photos, not yet sorted into papers |
+| ID | Institution | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| BB-132 |  | – |  |  |  | Photos | 9 photos, not yet sorted into papers |
 
 Do you know who wrote one of these papers, or can you give us more? [Write one short line in Discussions](https://github.com/orgs/BuddhistAI/discussions) and a maintainer contacts you privately.
