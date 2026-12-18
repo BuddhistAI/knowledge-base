@@ -84,12 +84,14 @@ Inputs: the website brief from the 15 Dec 2026 meeting with the Italian Buddhist
 - Mission 2 becomes a five-step loop (build tests, run, find gaps, fill, test again), with the AI-search route first and the training route as slower; example gap: Lamdre questions answered with Lamrim. Each tradition fills its own gaps; we build tools, train, support and measure; no promise on speed.
 - Gives institutions three steps to start (choose a subject, name reviewers, review AI answers) and adds a short FAQ.
 - Adds a "Who judged this ranking" list per evaluation (NT, 2026-12-18): every examiner is named with a public profile (name, title, institution, tradition, years of study, positions held) and the number of answers reviewed. No anonymous examiners: NT wants this to give weight to the evaluations and to select examiners. People who prefer not to be named can vote in public voting. Planned.
+- Adds a Partners page in the menu (NT, 2026-12-18): institutions (monastic and Buddhist universities, examination offices, monasteries, temples, shedras) share exam papers, choose examiners, or both, so AI is tested with the same exams, standards and examiners as their students. Each partner card has a logo, a short profile written with the partner, role badges, a website link, its examiners and its evaluations. No partner is named until it agrees; partner pages and the partner form are Planned. The About page examiner card links to it.
 - Follows the brief's rules: no WeBuddhist branding line, no lab claims, no pilots, funding figures or payments, no names without agreement.
 
 ## Journeys and pages
 
 - `understand-the-field`: step 1 changes from "Reads what BuddhistAI is (homepage)" to "Reads the About page: what, who, why, the two missions, what is ready". Update `ux/journeys/understand-the-field.md` when built.
 - `find-and-use-a-skill`: adds an optional step 0, the intro band. No other step changes.
+- New page `buddhistai.org/partners`: a way in for institutions (journey `share-a-benchmark`, institution path).
 - `share-a-benchmark`: adds a way in for examiners from the About page. Until an examiner sign-up exists, the card says so and points to open human voting.
 - When built, update `ux/journeys/understand-the-field.md`, `find-and-use-a-skill.md` and `share-a-benchmark.md`, and change their homepage links to buddhistai.org.
 
