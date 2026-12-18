@@ -1,10 +1,11 @@
-"""Regenerate the index tables in README.md, the "Found in workflows" list on each task page, the directory page, and the Languages tables."""
+"""Regenerate the index tables in README.md, the "Found in workflows" list on each task page, the directory page, the Languages tables, and the test-sets catalog."""
 import re
 import sys
 
 from pages import ROOT, load
 import directory
 import languages
+import testsets
 
 START, END = "<!-- index:start -->", "<!-- index:end -->"
 U_START, U_END = "<!-- used-in:start -->", "<!-- used-in:end -->"
@@ -55,6 +56,7 @@ def build():
     block = directory.render({tid: t["meta"]["title"] for tid, t in tasks.items()})
     out[page] = re.sub(re.escape(directory.START) + ".*?" + re.escape(directory.END), lambda m: block, text, flags=re.S)
     languages.build(out)
+    testsets.build(out, {tid: t["meta"]["title"] for tid, t in tasks.items()})
     return out
 
 
@@ -62,7 +64,7 @@ if __name__ == "__main__":
     check = "--check" in sys.argv
     stale = []
     for path, text in build().items():
-        if path.read_text(encoding="utf-8") != text:
+        if not path.exists() or path.read_text(encoding="utf-8") != text:
             stale.append(path.relative_to(ROOT))
             if not check:
                 path.write_text(text, encoding="utf-8")

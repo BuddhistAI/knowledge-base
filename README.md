@@ -13,6 +13,7 @@ The knowledge base has six sections, plus tutorials and the project basics:
 - **[Languages](languages/README.md)** show, for each Buddhist language, what data exists, who builds AI for it, and how well AI translates into it, with a table of Buddhist countries and regions. Use it to choose an AI before you translate into a language.
 - **[Papers](papers/README.md)** collect papers and method notes that community members wrote about AI for Buddhist tasks, with the full text in Markdown so an AI can read it.
 - **[Directory](directory/README.md)** lists Buddhist AI projects and datasets from all traditions and languages: who makes them, what they do, and how open they are. The entries live in [`directory/projects.yml`](directory/projects.yml) and [`directory/datasets.yml`](directory/datasets.yml). [Add a project or dataset](https://github.com/BuddhistAI/knowledge-base/issues/new?template=add-to-directory.yml) by pasting a link.
+- **[Test papers and test sets](test-sets/README.md)** lists every exam paper, question set and benchmark we know that can test AI on Buddhist tasks, with tradition, language, who made it, how it is used, and what is missing. The entries live in [`test-sets/test-sets.yml`](test-sets/test-sets.yml); [`test-sets/test-sets.json`](test-sets/test-sets.json) is the same data for the app.
 
 ```
 workflows  →  tasks  →  benchmarks + leaderboards  →  best skills
