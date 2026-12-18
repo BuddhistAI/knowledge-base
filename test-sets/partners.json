@@ -4,7 +4,8 @@
     "papers": "Exam papers or test sets",
     "examiners": "Examiners who grade AI answers",
     "data": "Data or tools",
-    "funding": "Funding or compute"
+    "funding": "Funding or compute",
+    "running": "Runs the project"
   },
   "partners": [
     {
@@ -17,6 +18,26 @@
         "funding"
       ],
       "logo": "https://buddhistai.github.io/assets/supporters/ubi.png"
+    },
+    {
+      "name": "Buddha Educational Foundation",
+      "country": "Taiwan",
+      "tradition": "All traditions",
+      "kind": "foundation",
+      "roles": [
+        "funding"
+      ],
+      "focus": "Tests of AI models and skills in Chinese (translation into Chinese and editing). The foundation publishes Buddhist books free of charge."
+    },
+    {
+      "name": "WeBuddhist",
+      "url": "https://webuddhist.com/",
+      "tradition": "All traditions",
+      "kind": "project",
+      "roles": [
+        "running"
+      ],
+      "focus": "Executing partner, does the day-to-day work"
     }
   ]
 }

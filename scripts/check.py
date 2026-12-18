@@ -54,6 +54,7 @@ for fid, f in flows.items():
 errors += directory.check(set(tasks))
 errors += languages.check()
 errors += testsets.check(set(tasks))
+errors += testsets.check_papers()
 
 r = subprocess.run([sys.executable, str(ROOT / "scripts" / "build.py"), "--check"], capture_output=True, text=True)
 if r.returncode:

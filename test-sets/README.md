@@ -59,6 +59,8 @@ Combined benchmarks: benchmarks built from parts of the sets below.
 
 Exam papers: real exam questions from a monastery, a school or a national exam system.
 
+The monastic papers are listed one by one, by lineage, on [Monastic exam papers we hold](exam-papers.md).
+
 | Test set | Tradition | Languages | Made by | Level or use | Task | Format and size | License and access | Status here |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **[Thai Dhamma Studies exams (Nak Tham)](https://huggingface.co/datasets/biodatlab/thai_buddhist_studies_exam)** [✎](https://github.com/BuddhistAI/knowledge-base/blob/main/test-sets/test-sets.yml#L50 "Edit this entry") | Thai Theravāda | Thai | Thai national Dhamma Studies exams; published by Mahidol University (biodatlab) | National Dhamma Studies exams for monks, novices, students and lay people; three levels | [Buddhist knowledge Q&A](../tasks/buddhist-knowledge-qa.md) | Multiple choice, four options. 4,075 questions from 29 papers (2020, 2022, 2023). | Apache-2.0<br>Open: open license, you may reuse it | [In BuddhistBench](https://github.com/BuddhistAI/buddhist-bench/tree/main/tracks/nak-tham)<br>**Help wanted:** A Thai reader to confirm which exam system the papers come from (monastic Nak Tham or lay Dhamma Studies). |
@@ -151,9 +153,11 @@ Each Buddhist language on our [Languages](../languages/README.md) pages, with th
 
 Partners are monasteries, nunneries, exam boards, universities, temples and other organizations that take part. They give exam papers, or name examiners who grade AI answers by the same standard as their human students. This makes the results more trustworthy. Each partner gets a report on how AI does on its exams, and credit if it agrees. We list an organization only after it agrees in writing.
 
-| Partner | Country | Tradition | Takes part with | Since |
-| --- | --- | --- | --- | --- |
-| <img src="https://buddhistai.github.io/assets/supporters/ubi.png" alt="" height="28"> **[Unione Buddhista Italiana (Italian Buddhist Union)](https://unionebuddhistaitaliana.it/en/)** | Italy | All traditions | Funding or compute | – |
+| Partner | Country | Tradition | Takes part with | Focus | Since |
+| --- | --- | --- | --- | --- | --- |
+| <img src="https://buddhistai.github.io/assets/supporters/ubi.png" alt="" height="28"> **[Unione Buddhista Italiana (Italian Buddhist Union)](https://unionebuddhistaitaliana.it/en/)** | Italy | All traditions | Funding or compute |  | – |
+| **Buddha Educational Foundation** | Taiwan | All traditions | Funding or compute | Tests of AI models and skills in Chinese (translation into Chinese and editing). The foundation publishes Buddhist books free of charge. | – |
+| **[WeBuddhist](https://webuddhist.com/)** | – | All traditions | Runs the project | Executing partner, does the day-to-day work | – |
 
 No exam board or monastery is listed yet: the first ones are being asked now. To become a partner, [write to us in Discussions](https://github.com/orgs/BuddhistAI/discussions).
 

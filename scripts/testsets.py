@@ -16,7 +16,8 @@ BB = {"included": "Included", "planned": "Planned", "candidate": "Candidate"}
 PARTNER_KINDS = ["exam-board", "monastery", "nunnery", "monastic-college", "university", "temple", "school",
                  "foundation", "project", "other"]
 ROLES = {"papers": "Exam papers or test sets", "examiners": "Examiners who grade AI answers",
-         "data": "Data or tools", "funding": "Funding or compute"}
+         "data": "Data or tools", "funding": "Funding or compute",
+         "running": "Runs the project"}
 FIELDS = ["name", "url", "kind", "traditions", "detail", "languages", "made_by", "level", "format", "size",
           "license", "access", "use", "checked"]
 KINDS = {  # value -> (heading, one-line meaning)
@@ -94,8 +95,8 @@ def check(task_ids):
         seen.add(e.get("name"))
     for e in load_partners():
         where = f"test-sets/partners.yml:{e.get('_line', '?')} ({e.get('name', '?')})"
-        errors += [f"{where}: missing '{k}'" for k in ["name", "url", "country", "tradition", "kind", "roles"] if k not in e]
-        if not str(e.get("url", "")).startswith("https://"):
+        errors += [f"{where}: missing '{k}'" for k in ["name", "tradition", "kind", "roles"] if k not in e]
+        if "url" in e and not str(e["url"]).startswith("https://"):
             errors.append(f"{where}: url must start with https://")
         if e.get("kind") not in PARTNER_KINDS:
             errors.append(f"{where}: kind must be one of {PARTNER_KINDS}")
@@ -191,7 +192,10 @@ def render(tasks, languages):
     lines += ["", "*Candidate* means we may add it; the decision is open.", "", "## What exists", ""]
     for k, (title, meaning) in KINDS.items():
         group = [e for e in entries if e["kind"] == k]
-        lines += [f"### {title}", "", f"{title}: {meaning}.", "",
+        lines += [f"### {title}", "", f"{title}: {meaning}.", ""]
+        if k == "exam-papers":
+            lines += ["The monastic papers are listed one by one, by lineage, on [Monastic exam papers we hold](exam-papers.md).", ""]
+        lines += [
                   "| Test set | Tradition | Languages | Made by | Level or use | Task | Format and size | License and access | Status here |",
                   "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
         for e in group:
@@ -216,17 +220,73 @@ def render(tasks, languages):
               "They give exam papers, or name examiners who grade AI answers by the same standard as their human students. "
               "This makes the results more trustworthy. Each partner gets a report on how AI does on its exams, and credit if it agrees. "
               "We list an organization only after it agrees in writing.", "",
-              "| Partner | Country | Tradition | Takes part with | Since |", "| --- | --- | --- | --- | --- |"]
+              "| Partner | Country | Tradition | Takes part with | Focus | Since |", "| --- | --- | --- | --- | --- | --- |"]
     for e in partners:
         logo = f'<img src="{e["logo"]}" alt="" height="28"> ' if e.get("logo") else ""
-        lines.append(f"| {logo}**[{cell(e['name'])}]({e['url']})** | {cell(e['country'])} | {cell(e['tradition'])} | "
-                     f"{', '.join(ROLES[r] for r in e['roles'])} | {e.get('since', '–')} |")
+        name = f"[{cell(e['name'])}]({e['url']})" if e.get("url") else cell(e["name"])
+        lines.append(f"| {logo}**{name}** | {cell(e.get('country', '–'))} | {cell(e['tradition'])} | "
+                     f"{', '.join(ROLES[r] for r in e['roles'])} | {cell(e.get('focus', ''))} | {e.get('since', '–')} |")
     lines += ["", "No exam board or monastery is listed yet: the first ones are being asked now. "
               "To become a partner, [write to us in Discussions](https://github.com/orgs/BuddhistAI/discussions).", ""]
     lines += ["", "**Help fill a gap.** Share past papers or a test set (see the box at the top of this page), "
               "[offer compute or API credits](https://github.com/BuddhistAI/buddhist-benchmarks/issues/new?template=donate-compute.yml) "
               "so we can test AI on a new set, or [ask in Discussions](https://github.com/orgs/BuddhistAI/discussions) "
               "how to support a tradition or language.", "", END]
+    return "\n".join(lines)
+
+
+LINEAGES = ["Nyingma", "Kagyu", "Sakya", "Geluk", "Jonang", "Rimé"]
+PAPER_FIELDS = {"id", "lineage", "title", "subject", "year_of_study", "exam_year", "format", "note"}
+PAPER_FORMATS = ["Typed text", "Scan (PDF)", "Photos", "Book (EPUB)"]
+
+
+def load_papers():
+    return yaml.safe_load((DIR / "exam-papers.yml").read_text(encoding="utf-8")) or []
+
+
+def check_papers():
+    errors, seen = [], set()
+    for e in load_papers():
+        where = f"test-sets/exam-papers.yml {e.get('id')}"
+        if set(e) - PAPER_FIELDS:
+            errors.append(f"{where}: unknown fields {sorted(set(e) - PAPER_FIELDS)} (never add institution, teacher or file links)")
+        if not re.fullmatch(r"BB-\d{3}", str(e.get("id"))) or e["id"] in seen:
+            errors.append(f"{where}: id must be a new BB-NNN register id")
+        seen.add(e.get("id"))
+        if e.get("lineage") not in LINEAGES:
+            errors.append(f"{where}: lineage must be one of {LINEAGES}")
+        if e.get("format") not in PAPER_FORMATS:
+            errors.append(f"{where}: format must be one of {PAPER_FORMATS}")
+        if re.search(r"https?://", str(e)):
+            errors.append(f"{where}: no links here (files are private)")
+    return errors
+
+
+def render_papers():
+    papers = load_papers()
+    lines = ["---", "title: Monastic exam papers we hold", "wide: true", "permalink: /test-sets/exam-papers/",
+             "summary: \"Every monastic exam paper we hold, by lineage: what text it examines, the year of study, the exam year and the format.\"",
+             "---", "", "<!-- Generated by scripts/build.py from test-sets/exam-papers.yml. Do not edit by hand. -->", "",
+             "# Monastic exam papers we hold", "",
+             f"We hold **{len(papers)} files** of past exam papers from Tibetan monastic colleges, collected for "
+             "[BuddhistBench](https://github.com/BuddhistAI/buddhist-bench) (see [Test papers and test sets](README.md)). "
+             "This page lists each one, so partners can see what we have and what is missing.", "",
+             "- We do not publish the papers or their questions. They stay private until the institution that wrote them gives written permission.",
+             "- We do not name the institution until it agrees to be credited. Institution names are removed from the titles below.",
+             "- The list is not checked yet: some files may be copies of others, or not exam papers. *Photos* rows are batches of photos not yet sorted into papers.",
+             "- **Subject** is filled only when the title names the text. Empty cells mean we do not know yet.", "",
+             "| Lineage | Files |", "| --- | --- |"]
+    for l in LINEAGES:
+        lines.append(f"| [{l}](#{l.lower().replace('é', '')}) | {sum(p['lineage'] == l for p in papers)} |")
+    for l in LINEAGES:
+        group = [p for p in papers if p["lineage"] == l]
+        lines += ["", f"## {l}", "", "| ID | Title (as on the paper) | Subject | Year of study | Exam year | Format | Note |",
+                  "| --- | --- | --- | --- | --- | --- | --- |"]
+        for p in group:
+            lines.append(f"| {p['id']} | {cell(p.get('title') or '–')} | {cell(p.get('subject') or '')} | {p.get('year_of_study') or ''} | "
+                         f"{p.get('exam_year') or ''} | {p['format']} | {cell(p.get('note', ''))} |")
+    lines += ["", "Do you know who wrote one of these papers, or can you give us more? "
+              "[Write one short line in Discussions](https://github.com/orgs/BuddhistAI/discussions) and a maintainer contacts you privately.", ""]
     return "\n".join(lines)
 
 
@@ -237,6 +297,9 @@ def build(out, tasks):
     block = render(tasks, load_languages())
     out[page] = re.sub(re.escape(START) + ".*?" + re.escape(END), lambda m: block, text, flags=re.S)
     out[DIR / "test-sets.json"] = to_json(load(), tasks)
+    out[DIR / "exam-papers.md"] = render_papers()
+    out[DIR / "exam-papers.json"] = json.dumps({"_comment": "Generated by scripts/build.py from test-sets/exam-papers.yml. Do not edit by hand.",
+                                                "papers": load_papers()}, ensure_ascii=False, indent=2) + "\n"
     partners = [{k: v for k, v in e.items() if not k.startswith("_")} for e in load_partners()]
     out[DIR / "partners.json"] = json.dumps({"_comment": "Generated by scripts/build.py from test-sets/partners.yml. Do not edit by hand.",
                                              "roles": ROLES, "partners": partners}, ensure_ascii=False, indent=2) + "\n"

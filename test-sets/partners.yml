@@ -5,14 +5,16 @@
 # (in the BuddhistBench partner tracker, never on GitHub).
 #
 # Fields
-# name, url (https), country, tradition (as the partner writes it, or "All traditions").
+# name, url (https, optional until checked), country (optional if not known), tradition (as the partner writes it, or "All traditions").
 # kind: exam-board, monastery, nunnery, monastic-college, university, temple, school, foundation, project, other.
 # roles: one or more of
 #   papers     - gives exam papers or test sets
 #   examiners  - names examiners or reviewers who grade AI answers by the same standard as human students
 #   data       - gives other data or tools
 #   funding    - funds the work or gives compute
+#   running    - runs the project day to day
 # logo: path under assets/partners/ or an https URL, given or approved by the partner (optional).
+# focus: what the partnership covers, in one plain line (optional).
 # about: one or two plain sentences in the partner's own words (optional).
 # since: YYYY-MM when the partner agreed (optional; leave it out if not known).
 
@@ -23,3 +25,17 @@
   kind: foundation
   roles: [funding]
   logo: https://buddhistai.github.io/assets/supporters/ubi.png
+
+- name: Buddha Educational Foundation
+  country: Taiwan
+  tradition: All traditions
+  kind: foundation
+  roles: [funding]
+  focus: Tests of AI models and skills in Chinese (translation into Chinese and editing). The foundation publishes Buddhist books free of charge.
+
+- name: WeBuddhist
+  url: https://webuddhist.com/
+  tradition: All traditions
+  kind: project
+  roles: [running]
+  focus: Executing partner, does the day-to-day work
