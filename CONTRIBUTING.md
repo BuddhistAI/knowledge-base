@@ -1,4 +1,6 @@
-# Contributing
+# Contributing (historical archive)
+
+**Public documentation has moved to [BuddhistAI Docs](https://buddhistai.org/docs).** Update the canonical Docs in [arena_frontend](https://github.com/BuddhistAI/arena_frontend), not this archived copy. The notes below describe the former knowledge-base workflow and are kept for history.
 
 This knowledge base is the shared place to learn about Buddhist tasks: what each task is, how it is measured, the workflows it comes from, and what our experiments found. Everyone who does Buddhist work is welcome here: translators, teachers, editors, artists, librarians, center staff, developers. You do not need to write code or use git. Please follow the [code of conduct](https://github.com/BuddhistAI/.github/blob/main/CODE_OF_CONDUCT.md).
 
