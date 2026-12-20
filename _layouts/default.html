@@ -1,44 +1,38 @@
+{% assign migrated = "tasks/buddhist-knowledge-qa.md|tasks/translation.md|tasks/annotation-detection.md|tasks/block-id-assignment.md|tasks/citation-mapping.md|tasks/edition-collation.md|tasks/entity-extraction.md|tasks/ocr.md|tasks/segmentation.md|tasks/spell-check.md|tasks/toc-extraction.md|tasks/term-extraction.md|tasks/text-cleanup.md|tasks/text-commentary-alignment.md|tasks/text-translation-alignment.md|tasks/translation-review.md|workflows/digital-edition-pipeline.md|workflows/translation.md|languages/README.md|languages/burmese.md|languages/buryat.md|languages/chinese.md|languages/classical-chinese.md|languages/dzongkha.md|languages/japanese.md|languages/kalmyk.md|languages/khmer.md|languages/korean.md|languages/himalayan-tibetic.md|languages/lao.md|languages/mongolian.md|languages/nepali.md|languages/newari.md|languages/pali.md|languages/sanskrit.md|languages/sinhala.md|languages/thai.md|languages/tibetan.md|languages/tuvan.md|languages/vietnamese.md|directory/README.md|learn/README.md|learn/add-a-benchmark.md|learn/evaluate-your-first-model.md|learn/improve-your-skill-with-gepa.md|learn/run-the-scorer.md|learn/write-your-first-skill.md|experiments/2026-11-tibetan-french-translation/README.md|experiments/2026-11-ai-intervention-study/README.md|experiments/README.md|experiments/2026-11-toc-tibetan-skills/README.md|experiments/2026-11-ai-intervention-study/LOG.md|experiments/2026-11-tibetan-french-translation/LOG.md|experiments/2026-11-toc-tibetan-skills/LOG.md|experiments/2026-11-ai-intervention-study/PLAN.md|experiments/2026-11-tibetan-french-translation/PLAN.md|experiments/2026-11-toc-tibetan-skills/PLAN.md|experiments/2026-11-toc-tibetan-skills/REPORT.md|papers/README.md|papers/subtracting-the-typological-baseline/README.md|papers/two-strategies-for-machine-translation-from-tibetan/README.md|papers/subtracting-the-typological-baseline/paper.md|papers/two-strategies-for-machine-translation-from-tibetan/paper.md|handbook/provenance.md|news/README.md|CODE_OF_CONDUCT.md" | split: "|" -%}
+{% assign destination = "https://buddhistai.org/docs#reference" -%}
+{% if migrated contains page.path -%}
+  {% capture destination %}https://buddhistai.org/docs?article={{ page.path | url_encode }}#reference{% endcapture -%}
+{% elsif page.path == "glossary.md" -%}
+  {% assign destination = "https://buddhistai.org/docs#terminology" -%}
+{% elsif page.path == "faq.md" -%}
+  {% assign destination = "https://buddhistai.org/docs#overview" -%}
+{% elsif page.path == "CONTRIBUTING.md" -%}
+  {% assign destination = "https://buddhistai.org/docs#community" -%}
+{% elsif page.path == "governance.md" or page.path contains "handbook/" or page.path contains "ux/" -%}
+  {% assign destination = "https://buddhistai.org/docs#product-constitution" -%}
+{% endif -%}
 <!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{% if page.title and page.url != "/" %}{{ page.title }} · {% endif %}{{ site.title }}</title>
-<meta name="description" content="{{ page.summary | default: site.description }}">
-<link rel="icon" href="{{ '/assets/logo-128.png' | relative_url }}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Noto+Serif+Tibetan:wght@400&display=swap">
-<link rel="stylesheet" href="{{ '/assets/buddhistai.css' | relative_url }}">
-<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+<meta name="robots" content="noindex, follow">
+<title>BuddhistAI documentation has moved</title>
+<link rel="canonical" href="{{ destination | escape }}">
+<script>
+  const target = new URL({{ destination | jsonify }});
+  if (target.searchParams.has("article") && window.location.hash.length > 1) {
+    target.searchParams.set("heading", decodeURIComponent(window.location.hash.slice(1)));
+  }
+  window.location.replace(target.href);
+</script>
+<noscript><meta http-equiv="refresh" content="0; url={{ destination | escape }}"></noscript>
 </head>
 <body>
-<header class="site-header"><div class="wrap">
-  <a class="brand" href="{{ '/' | relative_url }}"><img class="logo-light" src="{{ '/assets/logo-128.png' | relative_url }}" alt=""><img class="logo-dark" src="{{ '/assets/logo-dark-128.png' | relative_url }}" alt="">{{ site.title }}</a>
-  <nav class="site-nav">
-    <a href="{{ '/#tasks' | relative_url }}">Tasks</a>
-    <a href="{{ '/#workflows' | relative_url }}">Workflows</a>
-    <a href="{{ '/experiments/' | relative_url }}">Experiments</a>
-    <a href="{{ '/directory/' | relative_url }}">Directory</a>
-    <a href="{{ '/languages/' | relative_url }}">Languages</a>
-    <a href="{{ '/learn/' | relative_url }}">Learn</a>
-    <a href="{{ '/news/' | relative_url }}">News</a>
-    <a href="{{ '/CONTRIBUTING.html' | relative_url }}">Contribute</a>
-    <a href="https://github.com/orgs/BuddhistAI/discussions">Discussions</a>
-    <a href="https://buddhistai.github.io/buddhist-benchmarks/">Leaderboard</a>
-  </nav>
-</div></header>
-<main class="wrap{% unless page.wide %} narrow{% endunless %} prose{% if page.wide %} wide{% endif %}">
-<p class="edit-top"><a class="btn ghost small" href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">✎ Edit this page</a></p>
-{{ content }}
-<p class="edit">
-  <a href="https://github.com/{{ site.repository }}/edit/main/{{ page.path }}">✎ Edit this page</a>
-  · <a href="https://github.com/{{ site.repository }}/commits/main/{{ page.path }}">History</a>
-  · <a href="https://github.com/{{ site.repository }}/issues/new?title={{ page.title | default: page.path | url_encode }}%3A%20">Discuss</a>
-</p>
-</main>
-<footer class="site-footer"><div class="wrap cols">
-  <span>Open Buddhist AI benchmarks and skills · MIT</span>
-  <span><a href="{{ '/governance.html' | relative_url }}">Governance</a> · <a href="{{ '/faq.html' | relative_url }}">FAQ</a> · <a href="{{ '/glossary.html' | relative_url }}">Glossary</a> · <a href="{{ '/handbook/' | relative_url }}">Project handbook</a> · <a href="https://github.com/BuddhistAI">BuddhistAI on GitHub</a> · <a href="https://x.com/buddhist_ai">X</a> · <a href="https://buddhistai.github.io/buddhist-benchmarks/">Leaderboard</a></span>
-</div></footer>
+  <main>
+    <h1>BuddhistAI documentation has moved.</h1>
+    <p>There is now one documentation site: <a href="{{ destination | escape }}">BuddhistAI Docs</a>.</p>
+    <p>Old source files and research assets remain available in repository history.</p>
+  </main>
 </body>
 </html>
