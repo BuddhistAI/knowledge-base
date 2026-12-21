@@ -22,7 +22,7 @@
 # use:        what BuddhistAI does with it now:
 #             leaderboard (we rank models and skills on it), external-leaderboard (its makers run a leaderboard),
 #             imported (in BuddhistBench, not on a leaderboard yet), pilot (used in one pilot evaluation),
-#             building (we are making it), collected (we hold copies; permission not asked yet), planned (planned, no data yet), listed (it exists; we do not use it yet).
+#             building (we are making it), not-started (we hold copies; we have not started to use them), planned (planned, no data yet), listed (it exists; we do not use it yet).
 # buddhistbench: included, planned or candidate, when the set is (or will be) a part of BuddhistBench (optional).
 # missing:    what partners could help with (optional).
 # checked:    when we last checked the source (YYYY-MM).
@@ -92,9 +92,9 @@
   level: Years 1 to 10 of the monastic college course, 2025 and 2026. Madhyamaka, Prajñāpāramitā, Abhidharma, Vinaya, Uttaratantra, Bodhicaryāvatāra, Kālacakra, Collected Topics, logic, tantra
   format: Scans with typed text, open questions
   size: 49 scanned papers (PDF), most of them typed, and 2 photos
-  license: Permission not asked yet
+  license: Not started
   access: private
-  use: collected
+  use: not-started
   buddhistbench: planned
   missing: Answer keys or marking schemes, written permission, and examiners who can review answers.
   checked: 2026-12
@@ -109,9 +109,9 @@
   level: Monthly and annual exams, years 1 and 2, and question sets on Madhyamaka, Bodhicaryāvatāra, the Three Vows, generation stage and other texts
   format: Photos, scans and typed text, open questions
   size: 18 scanned papers or question sets (PDF) and 50 photos, many typed (count of papers to be checked)
-  license: Permission not asked yet
+  license: Not started
   access: private
-  use: collected
+  use: not-started
   buddhistbench: planned
   missing: Answer keys, written permission, and examiners who can review answers.
   checked: 2026-12
@@ -126,9 +126,9 @@
   level: Years 1 to 5 and a special class, 2023. Three Vows, Uttaratantra, Vinaya, Pramāṇavārttika, Treasury of Reasoning, Sūtrālaṃkāra, Abhidharmakośa, Madhyamaka
   format: Scans, 3 typed; open questions
   size: 9 papers
-  license: Permission not asked yet
+  license: Not started
   access: private
-  use: collected
+  use: not-started
   buddhistbench: planned
   missing: Answer keys, written permission, typed text for 6 papers, and examiners.
   checked: 2026-12
@@ -143,9 +143,9 @@
   level: Class-by-class question-and-answer sets on definitions (Pramāṇavārttika, Abhidharmakośa, Madhyamaka, Vinaya, Prajñāpāramitā, Collected Topics), first-year Lopon papers, and sets from 2019 and 2022
   format: Questions with answers (scans); a few files are study notes
   size: 31 files (PDF), 1 typed
-  license: Permission not asked yet
+  license: Not started
   access: private
-  use: collected
+  use: not-started
   buddhistbench: planned
   missing: Answer keys checked by examiners, written permission, papers from the Geluk examination board, and typed text.
   checked: 2026-12
@@ -160,9 +160,9 @@
   level: Madhyamaka and Prajñāpāramitā classes (years 2 and 4)
   format: Scans with typed text, plus 2 question-and-answer books
   size: 3 papers and 2 books
-  license: Permission not asked yet
+  license: Not started
   access: private
-  use: collected
+  use: not-started
   buddhistbench: planned
   missing: Answer keys, written permission, and examiners.
   checked: 2026-12
@@ -177,9 +177,9 @@
   level: Not yet identified
   format: Photos
   size: 9 photos, not yet sorted into papers
-  license: Permission not asked yet
+  license: Not started
   access: private
-  use: collected
+  use: not-started
   buddhistbench: planned
   checked: 2026-12
 
