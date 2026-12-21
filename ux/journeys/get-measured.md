@@ -32,11 +32,11 @@ Evaluations in the top menu has four tabs ([design](https://github.com/BuddhistA
 
 | # | Where | What the person does |
 | --- | --- | --- |
-| 1 | Evaluations, Browse evaluations (`/evaluations`, old address `/leaderboards`) | Reads the rankings of every evaluation. |
+| 1 | Evaluations, Browse evaluations (`/evaluations`, old address `/leaderboards`) | Reads the rankings of every evaluation. Signed in, first sees "Your evaluations": the ones they were invited to grade and have not finished, and the ones they created, last changed first ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)). |
 | 2 | Evaluations, Grade responses (`/evaluate`) | Grades AI answers in an evaluation that is open to them. |
-| 3 | Evaluations, Create and manage (`/studio`) | Signs in and creates an evaluation with their own material, or one from Benchmarks. |
+| 3 | Evaluations, Create and manage (`/studio`) | Signs in and creates an evaluation with their own material, or one from Tests (an exam paper can be sent to grading by people or by an AI). |
 | 3a (prefers to delegate) | Evaluations, Get help with an evaluation (`/evaluations/help`) | Describes the goal, gets a proposed plan, then continues in Studio or asks the BuddhistAI team. |
-| 4 | Browse evaluations | Reads the results when the evaluation is done. |
+| 4 | Browse evaluations | Finds their evaluation under "Created by you" and reads the results when it is done. |
 
 ## Pages this journey touches
 
