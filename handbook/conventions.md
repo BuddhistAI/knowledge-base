@@ -86,7 +86,7 @@ One look for every site. Source: [BuddhistAI/design](https://github.com/Buddhist
 ## Writing
 
 - Plain English for non-native readers. Short, literal sentences. No idioms. See [VOICE.md](https://github.com/BuddhistAI/design/blob/main/VOICE.md).
-- "Buddhist tasks", "Top performance", "Best value", "Share → Measure → Release", "best skill".
+- "Buddhist work" in headlines and general sentences (NT, 2026-12-20); "task" when a person chooses one thing, for example "More tasks". Not "Buddhist texts": texts are one area. "Top performance", "Best value", "Share → Measure → Release", "best skill".
 - Unicode for Tibetan, Sanskrit, Pali and Chinese; say which transliteration scheme you use.
 - Commit messages: a short sentence saying what changed, in the imperative ("Add …", "Fix …").
 

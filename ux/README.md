@@ -34,6 +34,7 @@ Drafts from what we know. Real feedback replaces guesses over time (each pain po
 | [Get a skill or model measured](journeys/get-measured.md) | Skill builder |
 | [Share a benchmark](journeys/share-a-benchmark.md) | Benchmark publisher |
 | [Understand the field](journeys/understand-the-field.md) | Funder |
+| [Report an AI mistake](journeys/report-an-ai-mistake.md) | Translator, Project lead |
 
 ## Standard
 

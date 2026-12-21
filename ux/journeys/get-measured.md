@@ -2,8 +2,8 @@
 title: "Journey: Get a skill or model measured"
 id: get-measured
 personas: [skill-builder]
-version: 0.1.0
-updated: 2026-11-18
+version: 0.2.0
+updated: 2026-12-21
 ---
 
 # Journey: Get a skill or model measured
@@ -25,6 +25,18 @@ updated: 2026-11-18
 | 5 | Release (if it leads) | The skill is promoted to buddhist-skills, and the new leader is announced. |
 
 Planned: submit by pasting a repo link, scoring by a GitHub Action, and maintainer approval (team call 2026-11-17). Kalden's leaderboard app will change steps 1 to 4.
+
+## Steps on buddhistai.org (2026-12-21)
+
+Evaluations in the top menu has four tabs ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-20-first-principles-navigation.md)).
+
+| # | Where | What the person does |
+| --- | --- | --- |
+| 1 | Evaluations, Browse evaluations (`/evaluations`, old address `/leaderboards`) | Reads the rankings of every evaluation. |
+| 2 | Evaluations, Grade responses (`/evaluate`) | Grades AI answers in an evaluation that is open to them. |
+| 3 | Evaluations, Create and manage (`/studio`) | Signs in and creates an evaluation with their own material, or one from Benchmarks. |
+| 3a (prefers to delegate) | Evaluations, Get help with an evaluation (`/evaluations/help`) | Describes the goal, gets a proposed plan, then continues in Studio or asks the BuddhistAI team. |
+| 4 | Browse evaluations | Reads the results when the evaluation is done. |
 
 ## Pages this journey touches
 
