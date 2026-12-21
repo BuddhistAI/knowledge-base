@@ -43,7 +43,7 @@ USE = {
     "imported": "In BuddhistBench",
     "pilot": "Used in a pilot",
     "building": "We are building it",
-    "collected": "Collected, permission not asked yet",
+    "not-started": "Not started",
     "planned": "Planned",
     "listed": "Not used yet",
 }
@@ -271,7 +271,7 @@ def render_papers():
              f"We hold **{len(papers)} files** of past exam papers from Tibetan monastic colleges, collected for "
              "[BuddhistBench](https://github.com/BuddhistAI/buddhist-bench) (see [Test papers and test sets](README.md)). "
              "This page lists each one, so partners can see what we have and what is missing.", "",
-             "- We do not publish the papers or their questions. They stay private until the institution that wrote them gives written permission.",
+             "- We do not publish the papers or their questions. Permission: not started.",
              "- **Institution** is the monastery, nunnery or college that set the paper, as written at the top of the paper. Empty means the paper does not show it, or we have not checked yet. "
              "Listing a paper here does not mean the institution is a partner: see [Partners](README.md#partners).",
              "- The list is not checked yet: some files may be copies of others, or not exam papers. *Photos* rows are batches of photos not yet sorted into papers.",
