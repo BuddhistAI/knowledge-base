@@ -9,7 +9,7 @@ summary: "Tutorial 5: let GEPA rewrite your skill's instructions to raise its sc
 
 **GEPA** is an optimizer in [DSPy](https://dspy.ai/): a strong model reads your skill's mistakes and rewrites its instructions, again and again, keeping what scores best.
 
-**Real example:** Tibetan TOC extraction. On Claude Haiku 5.5, the plain prompt scores 0.741. The GEPA version scores 0.824. It is today's **Most efficient** pick on the [leaderboard](https://buddhistai.github.io/buddhist-benchmarks/tasks/toc-extraction/bo/) (0.886 averaged over Haiku and Sonnet).
+**Real example:** Tibetan TOC extraction. On Claude Haiku 5.5, the plain prompt scores 0.741. The GEPA version scores 0.824. It is today's number 1 on Haiku on the [leaderboard](https://buddhistai.github.io/buddhist-benchmarks/tasks/toc-extraction/bo/) (0.886 averaged over Haiku and Sonnet).
 
 **You need:** Python 3, an Anthropic API key, and a scorer that gives feedback (Tutorials [1](run-the-scorer.md) and [3](write-your-first-skill.md)).
 
