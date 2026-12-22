@@ -27,7 +27,7 @@ A design passes when every persona it touches can finish their journey without h
 
 - Short, literal sentences for readers whose first language is not English. No idioms.
 - Every project word (benchmark, skill, provenance, Share → Measure → Release) is explained or linked the first time.
-- Our words: "Buddhist tasks", "Top performance", "Best value", "best skill".
+- Our words: "Buddhist tasks", "Best performance", "Most efficient", "best skill".
 
 ## 3. Trust
 
