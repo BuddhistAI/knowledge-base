@@ -2,7 +2,7 @@
 title: "Journey: Find and use a skill"
 id: find-and-use-a-skill
 personas: [translator, project-lead]
-version: 0.3.0
+version: 0.4.0
 updated: 2026-12-22
 ---
 
@@ -31,9 +31,9 @@ The app at [buddhistai.org](https://buddhistai.org) has a top menu with three pa
 | # | Where | What the person does |
 | --- | --- | --- |
 | 1 | Home | Presses "Find the best AI", or picks a work card: Buddhist Knowledge, Buddhist Translation or Transcription. The three steps below say where each result comes from. |
-| 2 | Best AI for your work (`/find`) | Sees results at once (all tasks, all languages or the last ones chosen, Top performance). Picks a preset (Knowledge, Translation, Transcription) or a task under "More tasks". To narrow the list, sets the language of the material and of the result and chooses "Top performance" or "Best value". On phones and tablets these sit under one button, "Languages and filters", which says what is applied ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-results-first.md)). |
-| 3 | A result card | Reads who graded, when, the Top performance (with the logo of the model's maker) and, when the costs are confirmed, the Best value and the cost for one answer. Opens the full results: the page of the test, under Test AIs. |
-| 4 (no result) | Best AI for your work, empty state | Reads why there is no result, then asks for help with a test, creates a test with the same task and languages, or opens What works. |
+| 2 | Best AI for your work (`/find`) | Sees rankings at once, first those in the language of the site, then the others. Picks a tab: Overview, Buddhist Knowledge, Buddhist Translation, Transcription, or a task under "More tasks". Changes the language: one field, or "From" and "Into" for translation. "More filters" has search, context and who graded ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-task-rankings.md)). |
+| 3 | The large ranking of a tab | Reads the Top performance (with the logo of the model's maker) and, when the costs are confirmed, the Best value and the cost for one answer. Compares up to ten AIs as bars. Reads who graded, when and how many items. Opens the full results: the page of the test, under Test AIs. Transcription has one large ranking for scanned pages and one for recordings. |
+| 4 (no result) | Best AI for your work, a line or a box | Reads that there is no result in the language yet, and sees the other results. For a task without any result, reads why, then asks for help with a test, creates a test with the same task and languages, or opens What works. |
 | 5 | What works (`/what-works`, in the footer, on Home and on Best AI for your work) | Reads how other people use AI for the same task. |
 
 ## Pages this journey touches
