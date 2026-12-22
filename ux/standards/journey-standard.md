@@ -28,6 +28,8 @@ A design passes when every persona it touches can finish their journey without h
 - Short, literal sentences for readers whose first language is not English. No idioms.
 - Every project word (benchmark, skill, provenance, Share → Measure → Release) is explained or linked the first time.
 - Our words: "Buddhist tasks", "Best performance", "Most efficient", "best skill".
+- **Few words** (NT, 2026-12-22: "this is a tool, not a novel"). A page shows what people need to act. Explanations go behind an (i) button or in a part that opens. A line that only repeats its heading or button is deleted.
+- **Never hidden:** what it costs, who can see or use something, a missing permission, what cannot be undone, and how sure a result is.
 
 ## 3. Trust
 
