@@ -78,7 +78,7 @@ One look for every site. Source: [BuddhistAI/design](https://github.com/Buddhist
 - `tokens.json` is the source of truth. `scripts/build.py` writes `css/tokens.css`, `buddhistai.css`, `tailwind.preset.js` and `tokens.js`. `scripts/check.py` checks WCAG AA contrast in light and dark mode. Never add a hex color anywhere else.
 - **Sites copy `buddhistai.css`** (they do not link to it across sites). Today: buddhist-benchmarks `site/buddhistai.css` and knowledge-base `assets/buddhistai.css`. After a design change, copy the new file into each site. The homepage still has its own inline CSS from the same design.
 - React apps use `buddhistai.css` + `tailwind.preset.js` (or `tokens.js` without Tailwind). See [Building the leaderboard app](leaderboard-app.md#design).
-- Colors mean one thing each: **lapis** = links, primary action, Top performance. **Saffron** = contribute, Best value. **Green** = measured, new leader, gains. **Red** = losses and errors only.
+- Colors mean one thing each: **lapis** = links, primary action, Best performance. **Saffron** = contribute, Most efficient. **Green** = measured, new leader, gains. **Red** = losses and errors only.
 - Fonts: Bricolage Grotesque (headings), Inter (text), JetBrains Mono (code, numbers), Noto Serif Tibetan (`lang="bo"`).
 - Layout works at 360px wide. Dark mode follows the system.
 - Logo: a caliper measuring an eight-spoke wheel with "AI" at the hub. The caliper is plain grey (#7A7A7A on light, #909090 on dark), the wheel is ink and a perfect circle. Files in design `assets/` (source: `logo.svg`). Emoji mark: ☸📊.
@@ -86,7 +86,7 @@ One look for every site. Source: [BuddhistAI/design](https://github.com/Buddhist
 ## Writing
 
 - Plain English for non-native readers. Short, literal sentences. No idioms. See [VOICE.md](https://github.com/BuddhistAI/design/blob/main/VOICE.md).
-- "Buddhist work" in headlines and general sentences (NT, 2026-12-20); "task" when a person chooses one thing, for example "More tasks". Not "Buddhist texts": texts are one area. "Top performance", "Best value", "Share → Measure → Release", "best skill".
+- "Buddhist work" in headlines and general sentences (NT, 2026-12-20); "task" when a person chooses one thing, for example a tab on Best AI for your work. Not "Buddhist texts": texts are one area. "Best performance", "Most efficient", "Share → Measure → Release", "best skill".
 - Unicode for Tibetan, Sanskrit, Pali and Chinese; say which transliteration scheme you use.
 - Commit messages: a short sentence saying what changed, in the imperative ("Add …", "Fix …").
 
