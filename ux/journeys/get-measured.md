@@ -2,7 +2,7 @@
 title: "Journey: Get a skill or model measured"
 id: get-measured
 personas: [skill-builder]
-version: 0.3.0
+version: 0.4.0
 updated: 2026-12-22
 ---
 
@@ -32,10 +32,11 @@ The way in is Test AIs in the top menu (called Evaluations until 2026-12-22). It
 
 | # | Where | What the person does |
 | --- | --- | --- |
-| 1 | Test AIs (`/evaluations`, old address `/leaderboards`) | Signed in, first sees "Your tests": the ones they were invited to grade and have not finished, and the ones they created, last changed first ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)). Then the three types of grading (human, AI, rule-based), each with one button, and the list of all tests with their results. |
+| 1 | Test AIs (`/evaluations`, old address `/leaderboards`) | Signed in, first sees "Your tests", then the open tests, each with its next action. This page only tests: papers are made in Exam papers for AI ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-papers-and-tests.md)). |
 | 2 | Human grading, "Grade answers" (`/evaluate`) | Grades AI answers in a test that is open to them. |
 | 2a (builds an AI) | Rule-based grading, "Submit your AI's answers" (`/evaluate?method=script`) | Downloads the inputs of a test, runs their model or skill, and submits the answers. Their own model does not need to be in the list of models. |
-| 3 | "Create a test", or the tab Create and manage (`/studio`) | Signs in and creates a test with their own material, or with an exam paper from Exam papers for AI (`/tests`). |
+| 3 | "Start a test" (`/evaluations/new`), or the tab Create and manage (`/studio`) | Chooses a paper, the AIs, and who grades: people, an AI judge, or both on the same answers. A program can grade only when each question has one right answer or a fixed rule. The page shows the expected cost. Saving costs nothing. |
+| 3b | The page of the test | Presses "Let the AIs answer", with the highest cost and who pays in sight. When all answers are there, people and the AI judge grade them. Their results stay apart. |
 | 3a (prefers to delegate) | Get help with a test (`/evaluations/help`) | Describes the goal, gets a proposed plan, then continues in Studio or asks the BuddhistAI team. |
 | 4 | Test AIs, "Your tests" | Finds their test under "Created by you", opens it in Studio, and from there reads the results when it is done. A public test with enough grades also appears in Best AI for your work. |
 
