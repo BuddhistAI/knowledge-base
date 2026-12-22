@@ -196,7 +196,7 @@ Repo: design.
 1. The homepage contributor row (`#people`) is generated every day by `scripts/update_contributors.py` in buddhistai.github.io. It adds commit authors of public BuddhistAI repos, public org members, authors of prompt library entries (`github`, `authors` and `avatar` in each buddhist-prompts `<topic>-<language>/<entry>/CARD.md`; people with no GitHub name show their picture or initials), and the GitHub names in `contributors-extra.json`. To credit someone by hand, add them to `contributors-extra.json`. Never edit the row between the `contributors:start` / `contributors:end` markers.
 2. Backers ("Supported by") are edited by hand in both the org profile (BuddhistAI/.github `profile/README.md`) and the homepage (`#people`), as text or logo cards.
 3. Only add a backer after NT confirms it. No logos without permission. WeBuddhist stays one card among others.
-4. On [buddhistai.org](https://buddhistai.org), add the organization in three places. arena_frontend `src/data/sponsors.ts` is the "Sponsors and partners" list on Home (alphabetical order). arena_frontend `src/pages/About.tsx` is the list on About. arena_backend `service/platform_community.py` (`support`) is the list on the Support page.
+4. On [buddhistai.org](https://buddhistai.org), add the organization in three places. arena_frontend `src/data/sponsors.ts` is the "Sponsors and partners" list on Home (the Italian Buddhist Union first, then alphabetical order). arena_frontend `src/pages/About.tsx` is the list on About. arena_backend `service/platform_community.py` (`support`) is the list on the Support page.
 5. Compute and API credit donors can be listed with the backers if they wish ([Conventions](conventions.md#credit)).
 
 ## Add a partner organization
