@@ -81,7 +81,7 @@ One look for every site. Source: [BuddhistAI/design](https://github.com/Buddhist
 - Colors mean one thing each: **lapis** = links, primary action, Top performance. **Saffron** = contribute, Best value. **Green** = measured, new leader, gains. **Red** = losses and errors only.
 - Fonts: Bricolage Grotesque (headings), Inter (text), JetBrains Mono (code, numbers), Noto Serif Tibetan (`lang="bo"`).
 - Layout works at 360px wide. Dark mode follows the system.
-- Logo: a caliper measuring an eight-spoke wheel with "AI" at the hub. The caliper is plain grey (#7A7A7A on light, #909090 on dark), the wheel is ink. Files in design `assets/`. Emoji mark: ☸📊.
+- Logo: a caliper measuring an eight-spoke wheel with "AI" at the hub. The caliper is plain grey (#7A7A7A on light, #909090 on dark), the wheel is ink and a perfect circle. Files in design `assets/` (source: `logo.svg`). Emoji mark: ☸📊.
 
 ## Writing
 
