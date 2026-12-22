@@ -9,7 +9,7 @@ This page says who decides what in BuddhistAI, and how. It is short on purpose. 
 
 ## What BuddhistAI is
 
-BuddhistAI is an open, shared project. It helps anyone working on a Buddhist project find the best-performing and best-value AI solution for their task, and it helps anyone who builds AI solutions share theirs and take part in the evaluations. Everything is public on [GitHub](https://github.com/BuddhistAI): skills, benchmarks, scores, decisions and the reasons for them. Code and our own data are MIT licensed. Imported data keeps its own license.
+BuddhistAI is an open, shared project. It helps anyone working on a Buddhist project find the best-performing and most efficient AI solution for their task, and it helps anyone who builds AI solutions share theirs and take part in the evaluations. Everything is public on [GitHub](https://github.com/BuddhistAI): skills, benchmarks, scores, decisions and the reasons for them. Code and our own data are MIT licensed. Imported data keeps its own license.
 
 ## Principles
 
@@ -44,7 +44,7 @@ Today the project lead is also the only maintainer. More maintainers will be add
 
 1. **Share.** Anyone shares a skill, or any file they give to AI. It is listed in the [prompt library](https://github.com/BuddhistAI/buddhist-prompts), unmeasured. A skill for a task with a benchmark is also added as a variant to the task's workshop repo.
 2. **Measure.** It is run on the task's benchmark with the standard models. The run gets a `result.json` in buddhist-benchmarks and a provenance record in the skill's repo.
-3. **Release.** If it is the **Top performance** (highest score) or the **Best value** (high score for at most a fifth of the top cost) on the latest data version, and it beats the current skill by more than the run-to-run noise, a maintainer copies it into buddhist-skills. The previous skill stays on the leaderboard as a challenger.
+3. **Release.** If it is the **Best performance** (highest score) or the **Most efficient** (high score for at most a fifth of the top cost) on the latest data version, and it beats the current skill by more than the run-to-run noise, a maintainer copies it into buddhist-skills. The previous skill stays on the leaderboard as a challenger.
 
 Only maintainers release skills into buddhist-skills, and only through the leaderboard. Nobody edits a released skill directly: improvements start as a new challenger and go through the same three steps. Details: [Promote a winner](handbook/how-to.md#promote-a-winner-to-buddhist-skills).
 

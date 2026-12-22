@@ -23,7 +23,7 @@ Last full review: 2026-11-17.
 
 ## Mission
 
-BuddhistAI helps **anyone who works on a Buddhist project** find the best AI solution for each task: the one with the best results (**Top performance**) and the one with the best results for its cost (**Best value**). It also helps **anyone who builds AI solutions** share them and take part in the evaluations.
+BuddhistAI helps **anyone who works on a Buddhist project** find the best AI solution for each task: the one with the best results (**Best performance**) and the one with the best results for its cost (**Most efficient**). It also helps **anyone who builds AI solutions** share them and take part in the evaluations.
 
 It is a community hub, not one organization's set of tools. Everything is open source and built together.
 
@@ -43,7 +43,7 @@ These come from NT, the project lead. Every page, site, commit message and socia
 
 1. **Buddhist tasks, not Buddhist texts.** Texts are one area. The project also covers translation, teaching, study, art and visual work, practice support, the running of centers, and personal AI setups (for example someone's Claude files). Tagline: "Open Buddhist AI benchmarks and skills".
 2. **Plain English.** Many readers are not native English speakers. Write short, literal sentences. No idioms ("in the open", "ship it", "side by side", "lab notebook"). See [VOICE.md](https://github.com/BuddhistAI/design/blob/main/VOICE.md).
-3. **Our words.** "Best performance" and "Most efficient" (NT, 2026-12-22; before: "Top performance" and "Best value", which the leaderboard, the static homepage and older pages still show). Without confirmed costs, "Most efficient" says "To be decided": never name an AI from costs that are not confirmed. Also never use "best overall" or Michelin-style names. The contributor path is **Share → Measure → Release**. Say "best skill", not "promoted", to users.
+3. **Our words.** "Best performance" and "Most efficient" (NT, 2026-12-22; before: "Top performance" and "Best value"; the code and old notes may still use these). Without confirmed costs, "Most efficient" says "To be decided": never name an AI from costs that are not confirmed. Also never use "best overall" or Michelin-style names. The contributor path is **Share → Measure → Release**. Say "best skill", not "promoted", to users.
 4. **Neutral branding.** BuddhistAI belongs to everyone who takes part. WeBuddhist is credited as one contributor among others, never as the lead or the brand. No "Maintained by WeBuddhist" or "founded by" lines.
 5. **We rank models as well as skills.** Every task leaderboard has a "No skill (plain prompt)" row per model, and models are compared directly.
 6. **BuddhistBench is one Q&A benchmark among others.** It is not a special pillar and is never featured above the other benchmarks.

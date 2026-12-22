@@ -133,7 +133,7 @@ Projects and datasets in the [Directory](../directory/README.md) that list Tibet
 - [BuddhistAI skills](https://github.com/BuddhistAI/buddhist-skills) (BuddhistAI): The best measured skill for each Buddhist task, per language, plus shared community skills.
 - [Intellexus](https://www.kc-tbts.uni-hamburg.de/projects/intellexus.html) (University of Hamburg, Reichman University and partners): EU-funded research project on AI for Buddhist texts in Sanskrit and Tibetan. Makers of DharmaBench.
 - [Tsadra Dharma AI Project](https://www.tsadra.org/ai-tools-for-tibetan-buddhist-translation/) (Tsadra Foundation with Dharmamitra): Webinars, slides and case studies on using AI tools in Tibetan translation work, and a Discord community for Dharma translation and AI.
-- [BuddhistAI benchmarks](https://buddhistai.github.io/buddhist-benchmarks/) (BuddhistAI): Open benchmarks and leaderboards for Buddhist tasks. Ranks models and skills by top performance and best value.
+- [BuddhistAI benchmarks](https://buddhistai.github.io/buddhist-benchmarks/) (BuddhistAI): Open benchmarks and leaderboards for Buddhist tasks. Ranks models and skills by best performance and efficiency.
 - [Awesome Tibetan NLP](https://github.com/tibetan-nlp/awesome-tibetan-nlp) (tibetan-nlp): List of Tibetan NLP tools and data.
 
 **Datasets** (35)

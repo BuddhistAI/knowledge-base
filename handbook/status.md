@@ -29,8 +29,8 @@ Status as of 2026-11-17. Update this page when something here changes.
 
 Benchmark `toc-extraction/bo` 2.0.0 (85 passages from two commentaries, one book held out). Headline metric: structure F1. Full table: [leaderboard](https://buddhistai.github.io/buddhist-benchmarks/tasks/toc-extraction/bo/); report: [REPORT.md](https://github.com/BuddhistAI/toc-extraction-tibetan/blob/main/REPORT.md); experiment: [2026-11-toc-tibetan-skills](../experiments/2026-11-toc-tibetan-skills/).
 
-- **Top performance:** TOC extraction (sa-bcad method) 1.0.0 on Claude Sonnet 5.5: 0.962, about $1.20 per 100 pages. This is the released skill.
-- **Best value:** TOC extraction (GEPA-optimized) 1.0.0 on Claude Haiku 5.5: 0.824, about $0.05 per 100 pages.
+- **Best performance:** TOC extraction (sa-bcad method) 1.0.0 on Claude Sonnet 5.5: 0.962, about $1.20 per 100 pages. This is the released skill.
+- **Most efficient:** TOC extraction (GEPA-optimized) 1.0.0 on Claude Haiku 5.5: 0.824, about $0.05 per 100 pages.
 - The two skills are a near-tie within run-to-run noise. On Sonnet 5.5 the plain prompt already scores 0.951; the skills help most on Haiku 5.5 (+0.08).
 - **Costs are estimates (≈):** the runs did not log tokens, so tokens were counted afterwards. A measured re-run (about $30) would replace them. Not decided yet.
 - **Known problem:** the held-out book's answer key (*The Jewel Garland*) misses many real headings. A Tibetan reader must check those 9 passages. That gives benchmark 2.0.1 (patch), then re-run the top two skills ([issue knowledge-base#1](https://github.com/BuddhistAI/knowledge-base/issues/1)).
@@ -43,7 +43,7 @@ Benchmark `toc-extraction/bo` 2.0.0 (85 passages from two commentaries, one book
 - **MCP server** serving the top skills to tools other than Claude: not built.
 - **Workflow skills** (skills that chain other skills, with end-to-end leaderboards): documented only ([buddhist-skills#2](https://github.com/BuddhistAI/buddhist-skills/issues/2)).
 - **One repo per benchmark** with a maturity level (Example → Draft → Reviewed → Stable): shown on the homepage, not built. Benchmarks still live inside buddhist-benchmarks.
-- **Best value and Top performance both in buddhist-skills:** decided, not built. Today one skill per task and language.
+- **Most efficient and Best performance both in buddhist-skills:** decided, not built. Today one skill per task and language.
 - **Intervention study** (does publishing sourced information change AI answers?): designed in buddhist-bench, plan not frozen ([knowledge-base#2](https://github.com/BuddhistAI/knowledge-base/issues/2)), waiting for keys and real items.
 - **Community parts not set up:** monthly digest, pinned help-wanted list. (The contributors list is generated daily, and includes community authors.)
 - **Sharing without a GitHub account:** not possible yet. The Share form needs a free GitHub account.
@@ -111,7 +111,7 @@ In rough order. Owners in brackets where known.
 5. **Fix the TOC answer key** with a Tibetan reader → benchmark 2.0.1 → re-run the top two with real token logging (replaces the estimated costs).
 6. **New benchmarks from Sitar's team:** segmentation, annotation detection, Tibetan spell check. Then promote their skills through the leaderboard [Sitar].
 7. **Split benchmarks into one repo each** with a maturity level, and make buddhist-benchmarks the list. Move the TOC data first and keep tags and Hugging Face names stable.
-8. **buddhist-skills holds both picks** (Top performance and Best value) per task and language; decide the folder naming.
+8. **buddhist-skills holds both picks** (Best performance and Most efficient) per task and language; decide the folder naming.
 9. **Monastery exam papers** as benchmarks, with permission records. Plan: [buddhist-benchmarks#1](https://github.com/BuddhistAI/buddhist-benchmarks/issues/1) with sub-issues #2 to #11.
 10. **Thai reader** for the imported set; **workflow owners** review their pages; more workflows from teaching, art and practice.
 11. **Community:** Discussions is set up (2026-11-17). Still to do: a contributors list, a help-wanted list, decide who posts on LinkedIn and X; maybe a chat channel later.
@@ -120,6 +120,7 @@ In rough order. Owners in brackets where known.
 
 ## Changes since the call
 
+- 2026-12-22: **The same two names everywhere:** "Best performance" and "Most efficient" also on the leaderboard site, the static homepage, the learn pages, the glossary and the design system (before: "Top performance" and "Best value"). Only the names changed. On the leaderboard, Most efficient is still the best score at 20% of the top cost or less, and costs marked ≈ are estimates.
 - 2026-12-22: **Less text on the rankings** (NT: "use tooltips and put less text", "still a bit too busy and crowded"). Best AI for your work shows the tabs, the title, two picks, the bars and one link; what was tested and what the numbers mean are behind small (i)s. A lead that can be chance reads "close to number 2". The page of a test follows the same rule. The rule for all pages: arena_frontend `docs/writing-less.md`. [Design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-less-text-rankings.md).
 - 2026-12-22: **Less text on buddhistai.org** (NT: "use tooltips and put less text. this is a tool, not a novel"). Explanations are behind (i) buttons or in parts that open; costs, who can see something and missing permission stay visible. It is now a rule for every page: [Writing less](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/writing-less.md) and the [UX standard](../ux/standards/journey-standard.md). Clearer names in Exam papers for AI: "Create an exam paper", "Benchmarks (with answer key)" and "Other exam papers". [Design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-less-text.md). The Tibetan and Chinese words need a native reader.
 - 2026-12-22: **Simpler rankings, and one tab for each task** (NT compared our page with arena.ai). Best AI for your work shows two picks side by side, **Best performance** and **Most efficient**, in place of "Top performance" and "Best value". When costs are missing, the second says "To be decided". Thin lines on the bars show how far a number can move by chance; other explanations are behind (i). Each task has its own tab, also those without results yet. Numbers of another language never stand under the chosen language, only links. The leaderboard, the static homepage and the learn pages still use the old names. [Design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-simpler-rankings.md).

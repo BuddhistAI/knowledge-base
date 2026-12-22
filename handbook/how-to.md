@@ -91,7 +91,7 @@ Repo: buddhist-benchmarks. Format: [docs/results.md](https://github.com/Buddhist
 6. CI rebuilds `LEADERBOARD.md`, the README table, `STATE.md` and the site, and publishes the results table to Hugging Face.
 7. **Update the homepage by hand:** the leaderboard preview on https://buddhistai.github.io/ is a `rows` array in buddhistai.github.io `index.html` (search for `const rows=`). Copy the new numbers there. (Planned: read them from the leaderboard data instead.)
 
-Top performance = highest headline score among shippable skills on the latest data version. Best value = highest score among options that cost at most 20% of the top performance. The script picks both.
+Best performance = highest headline score among shippable skills on the latest data version. Most efficient = highest score among options that cost at most 20% of the best performance. The script picks both.
 
 ## Promote a winner to buddhist-skills
 
@@ -122,14 +122,14 @@ Never edit a released `SKILL.md` directly. Improvements start as a challenger (a
 
 ## Announce a new leader
 
-When a submission becomes the Top performance or Best value pick for a task and language, or a new benchmark goes live:
+When a submission becomes the Best performance or Most efficient pick for a task and language, or a new benchmark goes live:
 
 1. Congratulate the author on the issue or PR.
 2. Add a post at the top of [News](../news/README.md) ([Post news](#post-news)), and post the same news in [Discussions → Announcements](https://github.com/orgs/BuddhistAI/discussions).
 3. Post on LinkedIn and X, crediting the person and their organization, with a link to the leaderboard row. Who owns the social accounts is not decided yet ([Status](status.md#open-questions)); until then, ask NT.
 4. Keep posts plain and neutral: what the task is, the score and cost, who made it, how to install it.
 
-Example: "New Best value for Tibetan TOC extraction: [skill] by [author, org] scores 0.82 on Claude Haiku 5.5 at about $0.05 per 100 pages. Install it from buddhist-skills. Leaderboard: [link]"
+Example: "New Most efficient for Tibetan TOC extraction: [skill] by [author, org] scores 0.82 on Claude Haiku 5.5 at about $0.05 per 100 pages. Install it from buddhist-skills. Leaderboard: [link]"
 
 ## Turn a Share issue into a prompt library entry
 
@@ -236,6 +236,6 @@ An offer arrives through the [Donate compute or API credits](https://github.com/
 Page: knowledge-base [news/README.md](../news/README.md).
 
 1. Add a section at the top: `## <day> <Month> <year> · <title>`, then two to five plain sentences with links (leaderboard row, skill, benchmark, person).
-2. Post for: a new Top performance or Best value, a new benchmark or data version, a new best skill release, a new partner organization or backer, a big change to the sites.
+2. Post for: a new Best performance or Most efficient pick, a new benchmark or data version, a new best skill release, a new partner organization or backer, a big change to the sites.
 3. Credit people and organizations by name. Neutral wording: what changed, who made it, where to find it.
 4. Copy the post to Discussions (Announcements) and to X ([@buddhist_ai](https://x.com/buddhist_ai), created 2026-11-17). LinkedIn: not set up yet.

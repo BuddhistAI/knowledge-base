@@ -1,6 +1,6 @@
 # BuddhistAI Knowledge base (historical archive)
 
-> BuddhistAI helps anyone working on a Buddhist project find the best-performing and best-value AI solution for their task, and helps anyone building AI solutions share theirs and take part in the evaluations. **This knowledge base is the shared place to learn about those tasks: what each task is, how projects do their work, and what our experiments found.**
+> BuddhistAI helps anyone working on a Buddhist project find the best-performing and most efficient AI solution for their task, and helps anyone building AI solutions share theirs and take part in the evaluations. **This knowledge base is the shared place to learn about those tasks: what each task is, how projects do their work, and what our experiments found.**
 
 **Documentation has moved to [BuddhistAI Docs](https://buddhistai.org/docs#reference).** This repository is a historical archive. Do not maintain a second copy of public documentation here; make documentation changes in [the main frontend repository](https://github.com/BuddhistAI/arena_frontend). The original pages and assets below are retained for provenance.
 

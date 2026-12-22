@@ -19,7 +19,7 @@ updated: 2026-12-22
 | # | Where | What the person does |
 | --- | --- | --- |
 | 1 | [Homepage](https://buddhistai.github.io/) | Reads what BuddhistAI is and picks their task in the task list. |
-| 2 | [Leaderboard](https://buddhistai.github.io/buddhist-benchmarks/) | Opens the task and language. Compares the **Top performance** and **Best value** rows, the "No skill" baseline and the cost per 100 pages. |
+| 2 | [Leaderboard](https://buddhistai.github.io/buddhist-benchmarks/) | Opens the task and language. Compares the **Best performance** and **Most efficient** rows, the "No skill" baseline and the cost per 100 pages. |
 | 3 | [buddhist-skills](https://github.com/BuddhistAI/buddhist-skills) | Installs the best skills as a Claude plugin, or copies one skill's `SKILL.md`. |
 | 4 | Their own AI tool | Uses the skill on their own text. |
 | 5 (no tool yet) | [Request form](https://github.com/BuddhistAI/buddhist-skills/issues/new?template=request.yml) | Asks for a solution for a task that is not covered. |

@@ -25,7 +25,7 @@ You lead a translation group, a monastery publishing project or a Dharma center.
 
 ## What you want
 
-- Compare options for a task: the Top performance option and the Best value option.
+- Compare options for a task: the Best performance option and the Most efficient option.
 - Know the cost, for example per 100 pages, and what quality you get for it.
 - Know who made each tool and whether the results can be trusted.
 
