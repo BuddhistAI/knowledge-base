@@ -2,8 +2,8 @@
 title: "Journey: Understand the field"
 id: understand-the-field
 personas: [funder]
-version: 0.2.0
-updated: 2026-12-21
+version: 0.3.0
+updated: 2026-12-22
 ---
 
 # Journey: Understand the field
@@ -23,10 +23,11 @@ updated: 2026-12-21
 | 3 | [Languages](../../languages/README.md) and [Directory](../../directory/README.md) | Sees data and projects per language, and who builds what. |
 | 4 | [Donate compute](https://github.com/BuddhistAI/buddhist-benchmarks/issues/new?template=donate-compute.yml) or [Discussions](https://github.com/orgs/BuddhistAI/discussions) | Offers support or asks a question. |
 
-## Steps on buddhistai.org (2026-12-21)
+## Steps on buddhistai.org (2026-12-22)
 
 | # | Where | What the person does |
 | --- | --- | --- |
+| 0 | Home, "How it works: three steps" | Reads where every result comes from: an exam paper, a test, the results ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-three-steps.md)). |
 | 1 | Home, "Help make authentic Dharma available to everyone who uses AI" | Reads what money pays for (AI testing, human graders), sees the supporters, and the links to the reported budget and to Partners. |
 | 2 | Support, Give (`/support#give`) | Chooses a purpose (a wish, not a promise), chooses to be named or not, gets a reference and opens the payment page (Stripe, in the name of WeBuddhist, the executing partner). |
 | 3 | Support, Reported inference budget (`/support#budget`) | Reads what the budget shows and what it does not show. |

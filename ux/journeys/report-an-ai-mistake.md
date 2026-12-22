@@ -2,8 +2,8 @@
 title: "Journey: Report an AI mistake"
 id: report-an-ai-mistake
 personas: [translator, project-lead]
-version: 0.1.0
-updated: 2026-12-21
+version: 0.1.1
+updated: 2026-12-22
 ---
 
 # Journey: Report an AI mistake
@@ -20,7 +20,7 @@ updated: 2026-12-21
 | --- | --- | --- |
 | 1 | "Report an AI mistake" button in the header of every page, or the box on Home | Opens the form (`/report`). No account is needed. |
 | 2 | The form | Says what they asked the AI to do, gives the question or passage, the answer and what seems wrong. The AI name, the language, the source, a link and an email are optional. Confirms that the text may be shared. |
-| 3 | After sending | Gets a reference. A person from the team reads each report; reports are not published. After a check, the team may use the question in a public evaluation without the sender's name. |
+| 3 | After sending | Gets a reference. A person from the team reads each report; reports are not published. After a check, the team may use the question in a public test without the sender's name. |
 
 Design: [first-principles navigation](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-20-first-principles-navigation.md).
 
