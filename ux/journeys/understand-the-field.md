@@ -28,7 +28,7 @@ updated: 2026-12-22
 | # | Where | What the person does |
 | --- | --- | --- |
 | 0 | Home, "How it works: three steps" | Reads where every result comes from: an exam paper, a test, the results ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-three-steps.md)). |
-| 0b | Best AI for your work, Overview (`/find`) | Sees the best three AIs of every test side by side, and a line that names the main tasks without results in the language, or in any language ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-task-rankings.md)). |
+| 0b | Best AI for your work, Overview (`/find`) | Reads first which main tasks have no results at all, and which have none in the language. Then sees one large bar chart for each main kind of work, with what it covers and who graded, and the best three AIs of every other test side by side ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-rankings-with-charts.md)). |
 | 1 | Home, "Help make authentic Dharma available to everyone who uses AI" | Reads what money pays for (AI testing, human graders), sees the supporters, and the links to the reported budget and to Partners. |
 | 2 | Support, Give (`/support#give`) | Chooses a purpose (a wish, not a promise), chooses to be named or not, gets a reference and opens the payment page (Stripe, in the name of WeBuddhist, the executing partner). |
 | 3 | Support, Reported inference budget (`/support#budget`) | Reads what the budget shows and what it does not show. |
