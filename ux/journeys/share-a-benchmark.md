@@ -2,7 +2,7 @@
 title: "Journey: Share a benchmark"
 id: share-a-benchmark
 personas: [benchmark-publisher]
-version: 0.2.0
+version: 0.3.0
 updated: 2026-12-22
 ---
 
@@ -28,10 +28,11 @@ updated: 2026-12-22
 
 | # | Where | What the person does |
 | --- | --- | --- |
-| 1 | Home, step 1 "Choose or create an exam paper", or Exam papers for AI in the top menu (`/tests`) | Sees two sections: Question papers (only the questions) and With answer key (a benchmark). Each card says what is ready and what is missing ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-three-steps.md)). |
-| 2 | "Create an exam paper. What do you have?" | Picks "Only the questions" or the kind of answer key. Studio opens with the type of grading filled in and only invited people allowed. |
+| 1 | Home, step 1 "Choose or create an exam paper", or Exam papers for AI in the top menu (`/tests`) | Sees their own papers first, then the papers that are ready to use, other known papers, and exam papers that still wait for their questions. Filter buttons and a search make the list shorter ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-papers-and-tests.md)). This page only makes papers. |
+| 2 | "Create a paper" (`/tests/new`) | Chooses the kind of answer, adds the questions (typed, pasted or in a file, with or without the correct answers), gives a name, and chooses who can open the paper. The page says who gets the questions. No AI and no cost here. |
+| 2a | The page of the paper (`/tests/paper/<id>`) | Reads the questions, changes the paper, and sees the tests that use it. The button "Start a test" goes to Test AIs with this paper. |
 | 3 | "Share exam papers" → Partners, "Become a partner" | An institution writes to the team in private (the form "Get help with a test", with an account) or in public (GitHub Discussions), and agrees what is shared, what stays private and how it is credited. |
-| 4 | Test AIs, then Best AI for your work | The paper is used in a test, and the results of a public test appear there. |
+| 4 | Test AIs, then Best AI for your work | The paper is used in one or more tests, and the results of a public test appear there. |
 
 ## Pages this journey touches
 
