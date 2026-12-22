@@ -10,7 +10,7 @@ Short answers. Words in **bold** are explained in the [Glossary](glossary.md). Y
 ## About the project
 
 **What is BuddhistAI?**
-An open project that tests AI models and skills on real Buddhist tasks and shares all results for free. For each task you see the **Top performance** and the **Best value**. People who build AI solutions can send theirs to be tested.
+An open project that tests AI models and skills on real Buddhist tasks and shares all results for free. For each task you see the **Best performance** and the **Most efficient**. People who build AI solutions can send theirs to be tested.
 
 **Who runs it?**
 It is a shared project. Many people and organizations contribute; none of them owns the brand. How decisions are made is on the [Governance](governance.md) page. Contributors and supporters are listed on the [homepage](https://buddhistai.github.io/#people).
@@ -27,7 +27,7 @@ Yes. Everything is public and MIT licensed (imported data keeps its own license)
 ## Using the results
 
 **Which AI should I use for my task?**
-Open the [leaderboard](https://buddhistai.github.io/buddhist-benchmarks/), find your task and language, and choose the Top performance (best quality) or the Best value (good quality, much cheaper). For translation into a Buddhist language, see [Languages](languages/README.md).
+Open the [leaderboard](https://buddhistai.github.io/buddhist-benchmarks/), find your task and language, and choose the Best performance (best quality) or the Most efficient (good quality, much cheaper). For translation into a Buddhist language, see [Languages](languages/README.md).
 
 **How do I install a skill?**
 Skills are in [buddhist-skills](https://github.com/BuddhistAI/buddhist-skills). In Claude Code: `claude plugin marketplace add BuddhistAI/buddhist-skills`, then `claude plugin install buddhist-skills-<language>@buddhistai` (for example `buddhist-skills-tibetan`). You can also copy the `SKILL.md` file into any assistant that reads skills, or paste it as instructions.

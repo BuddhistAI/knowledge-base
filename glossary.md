@@ -79,11 +79,11 @@ The words we use on our sites and in our repos, in plain English. Missing a word
 **Leaderboard**
 : The ranked table of models and skills for one task and language, with score and cost. [Leaderboard](https://buddhistai.github.io/buddhist-benchmarks/).
 
-**Top performance**
+**Best performance**
 : The option with the highest score for a task and language.
 
-**Best value**
-: The option with the highest score among those that cost at most a fifth (20%) of the Top performance. Often a smaller model with a good skill.
+**Most efficient**
+: The option with the highest score among those that cost at most a fifth (20%) of the Best performance. Often a smaller model with a good skill.
 
 **Cost**
 : What one pass over the benchmark costs, from the tokens used and the model's list price. Shown per 100 pages where possible.
@@ -95,7 +95,7 @@ The words we use on our sites and in our repos, in plain English. Missing a word
 : A skill that is measured on the leaderboard but is not the current best skill.
 
 **Best skill** (or **released skill**)
-: The skill in buddhist-skills for a task and language, because it is the Top performance or the Best value on the leaderboard. Maintainers call this step "promotion".
+: The skill in buddhist-skills for a task and language, because it is the Best performance or the Most efficient on the leaderboard. Maintainers call this step "promotion".
 
 **Arena** (planned)
 : A page where people read two answers to the same request, without knowing which model made them, and pick the better one. Votes rank tasks that are hard to score with a program, such as translation.

@@ -13,8 +13,8 @@ Kalden is building a leaderboard web app (FastAPI + React), with a first version
 
 NT's target (2026-11-17) is a site in the style of [AI Hero](https://www.aihero.dev/) with three parts:
 
-1. **Skills page.** For each task and language: the **Top performance** skill and the **Best value** skill, with how to install each.
-2. **Leaderboard.** All tasks on one board, two views (Top performance and Best value). Models are ranked with no skill ("No skill (plain prompt)") and with each skill, with filters (model, open weights or commercial, skills only). The leaderboard decides which skill goes into buddhist-skills.
+1. **Skills page.** For each task and language: the **Best performance** skill and the **Most efficient** skill, with how to install each.
+2. **Leaderboard.** All tasks on one board, two views (Best performance and Most efficient). Models are ranked with no skill ("No skill (plain prompt)") and with each skill, with filters (model, open weights or commercial, skills only). The leaderboard decides which skill goes into buddhist-skills.
 3. **Arena**, in the style of [arena.ai](https://arena.ai/): readers vote blind between two answers; votes become an Elo-style rating per task and language. For tasks with no single right answer, such as translation.
 
 The current homepage (https://buddhistai.github.io/) is the approved design for all of this. Read it first: every section there (task picker, skills by task, leaderboard tabs, model table, arena example, request form, benchmark maturity ladder, workflows, paste-a-link contribute flow, people) is a part the app may take over. The static leaderboard (https://buddhistai.github.io/buddhist-benchmarks/) shows what the data supports today.
@@ -43,7 +43,7 @@ Files to read (all in public repos; raw URL pattern `https://raw.githubuserconte
 
 There is also a flat results table on Hugging Face: [`BuddhistAI/buddhist-benchmarks-results`](https://huggingface.co/datasets/BuddhistAI/buddhist-benchmarks-results), one row per `result.json`.
 
-**Reuse the logic, do not reinvent it.** buddhist-benchmarks `scripts/build_leaderboards.py` already does: the cost per 100 pages (1 page = 1,500 input characters; tokens × `models.json` prices), the Top performance and Best value picks (Best value = top score among shippable options costing at most 20% of the top performance), gain over the no-skill row, ranking only within one data version and model, hiding `hidden` skills, showing `reference` and `baseline` rows unranked. The rules are written down in [docs/results.md](https://github.com/BuddhistAI/buddhist-benchmarks/blob/main/docs/results.md). Port them to Python in the FastAPI app, or import that module, so both sites always agree.
+**Reuse the logic, do not reinvent it.** buddhist-benchmarks `scripts/build_leaderboards.py` already does: the cost per 100 pages (1 page = 1,500 input characters; tokens × `models.json` prices), the Best performance and Most efficient picks (Most efficient = top score among shippable options costing at most 20% of the best performance), gain over the no-skill row, ranking only within one data version and model, hiding `hidden` skills, showing `reference` and `baseline` rows unranked. The rules are written down in [docs/results.md](https://github.com/BuddhistAI/buddhist-benchmarks/blob/main/docs/results.md). Port them to Python in the FastAPI app, or import that module, so both sites always agree.
 
 ## Design
 
@@ -56,12 +56,12 @@ module.exports = { presets: [require('./tailwind.preset.js')], content: ['./src/
 
 ```tsx
 import './buddhistai.css';   // tokens + components; dark mode follows the system
-<div className="pick top"><span className="lab">Top performance</span>…</div>
+<div className="pick top"><span className="lab">Best performance</span>…</div>
 ```
 
 - Copy `buddhistai.css` and `tailwind.preset.js` (or `tokens.js` without Tailwind) from the design repo into the app. Add the app to the "copy into each site" list in the design README.
-- Use the existing parts and class names: header, footer, buttons, chips, cards, Top performance / Best value picks, badges, status labels, tables, maturity ladder, paste-a-repo box.
-- No new hex colors. Lapis = Top performance and links; saffron = Best value and contribute; green = measured and new leader; red = losses only.
+- Use the existing parts and class names: header, footer, buttons, chips, cards, Best performance / Most efficient picks, badges, status labels, tables, maturity ladder, paste-a-repo box.
+- No new hex colors. Lapis = Best performance and links; saffron = Most efficient and contribute; green = measured and new leader; red = losses only.
 - Tibetan text gets `lang="bo"`. Layout must work at 360px wide. Words follow [VOICE.md](https://github.com/BuddhistAI/design/blob/main/VOICE.md).
 
 ## Submission flow
@@ -73,7 +73,7 @@ Decided at the 2026-11-17 call; not built yet. Model it on BDRC's OCR leaderboar
 3. The entry is listed at once under Community (unmeasured).
 4. A GitHub Action runs it on every benchmark for its task, on the standard models, using a **sponsor key** (Dave offered inference keys). Set a spending limit and an iteration limit.
 5. A maintainer checks and approves. The `result.json` is committed to buddhist-benchmarks (so the score stays in git).
-6. If it becomes Top performance or Best value, it is promoted to buddhist-skills and the author is announced on LinkedIn and X ([how-to](how-to.md#announce-a-new-leader)).
+6. If it becomes the Best performance or Most efficient pick, it is promoted to buddhist-skills and the author is announced on LinkedIn and X ([how-to](how-to.md#announce-a-new-leader)).
 
 Contributors may not come back to update their entries, so the flow should work from the link alone. Today the homepage's paste box only opens a prefilled buddhist-skills issue (`request.yml` or `share.yml`), and a maintainer does the rest by hand.
 
@@ -97,7 +97,7 @@ Not decided. Today all sites are GitHub Pages under `buddhistai.github.io`. NT b
 
 - Every number on the page comes from a file in git; nothing typed by hand.
 - Rows from different data versions are never ranked together.
-- "Top performance" and "Best value" (not "best overall"), "Buddhist tasks", plain English.
+- "Best performance" and "Most efficient" (not "best overall"), "Buddhist tasks", plain English.
 - Models are ranked too, with a "No skill" row; BuddhistBench is one Q&A benchmark among others.
 - Planned features (arena, automatic scoring, MCP) are labelled as planned.
 - Credits are neutral: contributors listed alphabetically, no lead organization.

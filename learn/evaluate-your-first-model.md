@@ -68,4 +68,4 @@ Two ways to put your model on the leaderboard:
 ## Try next
 
 - Change `PROMPT` in the script and see if the score goes up. When it does, you have the start of a skill: [Tutorial 3](write-your-first-skill.md).
-- Try other models. Which one gives the **Best value** (a high score for much less money)?
+- Try other models. Which one is the **most efficient** (a high score for much less money)?
