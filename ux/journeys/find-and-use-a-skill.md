@@ -24,15 +24,15 @@ updated: 2026-12-21
 | 4 | Their own AI tool | Uses the skill on their own text. |
 | 5 (no tool yet) | [Request form](https://github.com/BuddhistAI/buddhist-skills/issues/new?template=request.yml) | Asks for a solution for a task that is not covered. |
 
-## Steps on buddhistai.org (2026-12-21)
+## Steps on buddhistai.org (2026-12-22)
 
-The app at [buddhistai.org](https://buddhistai.org) now has a top menu: Home, Find AI, Evaluations, Tests, What works ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-20-first-principles-navigation.md)). A button with a globe at the top right shows the language in use and opens a menu with the four languages (each in its own script, with its English name) and the appearance: Same as device, Light, Dark ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)).
+The app at [buddhistai.org](https://buddhistai.org) now has a top menu: Home, Find AI, Rank AI, AI test papers, What works ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-20-first-principles-navigation.md); names since 2026-12-22, [design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-clearer-menu-names.md)). A button with a globe at the top right shows the language in use and opens a menu with the four languages (each in its own script, with its English name) and the appearance: Same as device, Light, Dark ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)).
 
 | # | Where | What the person does |
 | --- | --- | --- |
 | 1 | Home | Reads the two doors and picks "Find the best AI", or a work card: Buddhist Knowledge, Buddhist Translation or Transcription. |
 | 2 | Find AI (`/find`) | Sees results at once (all tasks, all languages or the last ones chosen, Top performance). Picks a preset (Knowledge, Translation, Transcription) or a task under "More tasks". To narrow the list, sets the language of the material and of the result and chooses "Top performance" or "Best value". On phones and tablets these sit under one button, "Languages and filters", which says what is applied ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-results-first.md)). |
-| 3 | Find AI cards | Reads who judged, when, the Top performance and, when the costs are confirmed, the Best value and the cost for one answer. Opens the full evidence under Evaluations. |
+| 3 | Find AI cards | Reads who judged, when, the Top performance and, when the costs are confirmed, the Best value and the cost for one answer. Opens the full evidence under Rank AI (the evaluation page). |
 | 4 (no result) | Find AI empty state | Reads why there is no result, then creates an evaluation, asks for help, or opens What works. |
 | 5 | What works (`/what-works`) | Reads how other people use AI for the same task. |
 
