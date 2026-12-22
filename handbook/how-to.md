@@ -158,6 +158,8 @@ Repo: buddhist-benchmarks (see its [CONTRIBUTING.md](https://github.com/Buddhist
 
 When two groups have different benchmarks for the same task, keep both and score new skills on both.
 
+**From an exam paper without correct answers:** add its questions on the [Tests](https://buddhistai.org/tests) page of buddhistai.org (team only), then create an evaluation from the paper or from all papers of a college. The questions stay private. The full method, including how the correct answers are made, is in the site's Docs: [From exam papers to a benchmark](https://buddhistai.org/docs#exam-papers-to-benchmark). Team steps: [Share a benchmark](../ux/journeys/share-a-benchmark.md).
+
 ## Add a task, a language or a model
 
 - **Task:** a page `tasks/<id>.md` here (copy `templates/task.md`) and a `planned` entry in buddhist-benchmarks `tasks/index.json`. Run `python3 scripts/build.py` here.

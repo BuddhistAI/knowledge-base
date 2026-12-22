@@ -2,8 +2,8 @@
 title: "Journey: Share a benchmark"
 id: share-a-benchmark
 personas: [benchmark-publisher]
-version: 0.1.0
-updated: 2026-11-18
+version: 0.2.0
+updated: 2026-12-22
 ---
 
 # Journey: Share a benchmark
@@ -24,6 +24,19 @@ updated: 2026-11-18
 | 4 | Maintainer | Prepares the data in the standard format (`id`, `input`, `target`, `metadata`) from the [benchmark template](https://github.com/BuddhistAI/template-benchmark). |
 | 5 | Leaderboard | The benchmark is listed, and models and skills are scored on it. |
 
+## Exam papers on buddhistai.org (team steps, 2026-12-22)
+
+For exam papers that the team already holds. Only administrators see these steps. The questions stay with the team and invited graders.
+
+| # | Where | What the team member does |
+| --- | --- | --- |
+| 1 | [Tests](https://buddhistai.org/tests), a paper's card | Presses **Add questions** and pastes the typed paper. |
+| 2 | The paper's page | Corrects the questions that were found, compares them with the original paper, and saves. |
+| 3 | Tests, **Collections** | Presses **Test AI, graded by people** (or by an AI) for all papers of a college. In Studio, **Use exam papers** does the same for any papers. |
+| 4 | Studio | Chooses the models, invites graders, and publishes. |
+
+The full method, from paper to benchmark, is in the site's Docs: [From exam papers to a benchmark](https://buddhistai.org/docs#exam-papers-to-benchmark). Design: [exam paper questions](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-exam-paper-questions.md).
+
 ## Pages this journey touches
 
-Homepage benchmark sections, the propose and expert-review forms, the template-benchmark README, buddhist-benchmarks `CONTRIBUTING.md`, the [Add a benchmark](../../learn/README.md) tutorial.
+The Tests page, the page of one exam paper and Studio on buddhistai.org; homepage benchmark sections, the propose and expert-review forms, the template-benchmark README, buddhist-benchmarks `CONTRIBUTING.md`, the [Add a benchmark](../../learn/README.md) tutorial.
