@@ -2,8 +2,8 @@
 title: "Journey: Get a skill or model measured"
 id: get-measured
 personas: [skill-builder]
-version: 0.2.0
-updated: 2026-12-21
+version: 0.3.0
+updated: 2026-12-22
 ---
 
 # Journey: Get a skill or model measured
@@ -28,16 +28,16 @@ Planned: submit by pasting a repo link, scoring by a GitHub Action, and maintain
 
 ## Steps on buddhistai.org (2026-12-22)
 
-Rank AI in the top menu (called Evaluations until 2026-12-22) has four tabs ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-20-first-principles-navigation.md), [names](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-clearer-menu-names.md)). A line under its first heading says what an evaluation is and links to create one, get help, and, for AI builders, submit answers.
+The way in is Test AIs in the top menu (called Evaluations until 2026-12-22). It is step 2 of the three steps on Home ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-three-steps.md)). An "evaluation" is now called a "test" on the site: AIs answer one exam paper, and the answers are graded.
 
 | # | Where | What the person does |
 | --- | --- | --- |
-| 1 | Rank AI, Browse evaluations (`/evaluations`, old address `/leaderboards`) | Reads the rankings of every evaluation. Signed in, first sees "Your evaluations": the ones they were invited to grade and have not finished, and the ones they created, last changed first ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)). |
-| 2 | Rank AI, Grade responses (`/evaluate`) | Grades AI answers in an evaluation that is open to them. |
-| 2a (builds an AI) | Rank AI, Grade responses with the method Rule-based grading (`/evaluate?method=script`, the link "submit their answers" under the heading) | Downloads the inputs of a rule-based evaluation, runs their model or skill, and uses "Submit outputs". |
-| 3 | Rank AI, Create and manage (`/studio`) | Signs in and creates an evaluation with their own material, or one from AI test papers (`/tests`) (an exam paper can be sent to grading by people or by an AI). |
-| 3a (prefers to delegate) | Rank AI, Get help with an evaluation (`/evaluations/help`) | Describes the goal, gets a proposed plan, then continues in Studio or asks the BuddhistAI team. |
-| 4 | Browse evaluations | Finds their evaluation under "Created by you", opens it in Studio, and from there reads the results when it is done. |
+| 1 | Test AIs (`/evaluations`, old address `/leaderboards`) | Signed in, first sees "Your tests": the ones they were invited to grade and have not finished, and the ones they created, last changed first ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)). Then the three types of grading (human, AI, rule-based), each with one button, and the list of all tests with their results. |
+| 2 | Human grading, "Grade answers" (`/evaluate`) | Grades AI answers in a test that is open to them. |
+| 2a (builds an AI) | Rule-based grading, "Submit your AI's answers" (`/evaluate?method=script`) | Downloads the inputs of a test, runs their model or skill, and submits the answers. Their own model does not need to be in the list of models. |
+| 3 | "Create a test", or the tab Create and manage (`/studio`) | Signs in and creates a test with their own material, or with an exam paper from Exam papers for AI (`/tests`). |
+| 3a (prefers to delegate) | Get help with a test (`/evaluations/help`) | Describes the goal, gets a proposed plan, then continues in Studio or asks the BuddhistAI team. |
+| 4 | Test AIs, "Your tests" | Finds their test under "Created by you", opens it in Studio, and from there reads the results when it is done. A public test with enough grades also appears in Best AI for your work. |
 
 ## Pages this journey touches
 

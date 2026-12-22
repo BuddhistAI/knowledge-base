@@ -2,8 +2,8 @@
 title: "Journey: Find and use a skill"
 id: find-and-use-a-skill
 personas: [translator, project-lead]
-version: 0.2.0
-updated: 2026-12-21
+version: 0.3.0
+updated: 2026-12-22
 ---
 
 # Journey: Find and use a skill
@@ -26,15 +26,15 @@ updated: 2026-12-21
 
 ## Steps on buddhistai.org (2026-12-22)
 
-The app at [buddhistai.org](https://buddhistai.org) now has a top menu: Home, Find AI, Rank AI, AI test papers, What works ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-20-first-principles-navigation.md); names since 2026-12-22, [design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-clearer-menu-names.md)). A button with a globe at the top right shows the language in use and opens a menu with the four languages (each in its own script, with its English name) and the appearance: Same as device, Light, Dark ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)).
+The app at [buddhistai.org](https://buddhistai.org) has a top menu with three pages: Best AI for your work, Test AIs, Exam papers for AI. The logo opens Home ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-three-steps.md)). Home shows the whole site as three steps: 1 an exam paper, 2 a test, 3 the results. Each of the three pages shows its step and leads to the next one. A button with a globe at the top right shows the language in use and opens a menu with the four languages (each in its own script, with its English name) and the appearance: Same as device, Light, Dark ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)).
 
 | # | Where | What the person does |
 | --- | --- | --- |
-| 1 | Home | Reads the two doors and picks "Find the best AI", or a work card: Buddhist Knowledge, Buddhist Translation or Transcription. |
-| 2 | Find AI (`/find`) | Sees results at once (all tasks, all languages or the last ones chosen, Top performance). Picks a preset (Knowledge, Translation, Transcription) or a task under "More tasks". To narrow the list, sets the language of the material and of the result and chooses "Top performance" or "Best value". On phones and tablets these sit under one button, "Languages and filters", which says what is applied ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-results-first.md)). |
-| 3 | Find AI cards | Reads who judged, when, the Top performance and, when the costs are confirmed, the Best value and the cost for one answer. Opens the full evidence under Rank AI (the evaluation page). |
-| 4 (no result) | Find AI empty state | Reads why there is no result, then creates an evaluation, asks for help, or opens What works. |
-| 5 | What works (`/what-works`) | Reads how other people use AI for the same task. |
+| 1 | Home | Presses "Find the best AI", or picks a work card: Buddhist Knowledge, Buddhist Translation or Transcription. The three steps below say where each result comes from. |
+| 2 | Best AI for your work (`/find`) | Sees results at once (all tasks, all languages or the last ones chosen, Top performance). Picks a preset (Knowledge, Translation, Transcription) or a task under "More tasks". To narrow the list, sets the language of the material and of the result and chooses "Top performance" or "Best value". On phones and tablets these sit under one button, "Languages and filters", which says what is applied ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-results-first.md)). |
+| 3 | A result card | Reads who graded, when, the Top performance (with the logo of the model's maker) and, when the costs are confirmed, the Best value and the cost for one answer. Opens the full results: the page of the test, under Test AIs. |
+| 4 (no result) | Best AI for your work, empty state | Reads why there is no result, then asks for help with a test, creates a test with the same task and languages, or opens What works. |
+| 5 | What works (`/what-works`, in the footer, on Home and on Best AI for your work) | Reads how other people use AI for the same task. |
 
 ## Pages this journey touches
 
