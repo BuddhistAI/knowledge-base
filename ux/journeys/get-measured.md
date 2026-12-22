@@ -26,16 +26,17 @@ updated: 2026-12-21
 
 Planned: submit by pasting a repo link, scoring by a GitHub Action, and maintainer approval (team call 2026-11-17). Kalden's leaderboard app will change steps 1 to 4.
 
-## Steps on buddhistai.org (2026-12-21)
+## Steps on buddhistai.org (2026-12-22)
 
-Evaluations in the top menu has four tabs ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-20-first-principles-navigation.md)).
+Rank AI in the top menu (called Evaluations until 2026-12-22) has four tabs ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-20-first-principles-navigation.md), [names](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-clearer-menu-names.md)). A line under its first heading says what an evaluation is and links to create one, get help, and, for AI builders, submit answers.
 
 | # | Where | What the person does |
 | --- | --- | --- |
-| 1 | Evaluations, Browse evaluations (`/evaluations`, old address `/leaderboards`) | Reads the rankings of every evaluation. Signed in, first sees "Your evaluations": the ones they were invited to grade and have not finished, and the ones they created, last changed first ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)). |
-| 2 | Evaluations, Grade responses (`/evaluate`) | Grades AI answers in an evaluation that is open to them. |
-| 3 | Evaluations, Create and manage (`/studio`) | Signs in and creates an evaluation with their own material, or one from Tests (an exam paper can be sent to grading by people or by an AI). |
-| 3a (prefers to delegate) | Evaluations, Get help with an evaluation (`/evaluations/help`) | Describes the goal, gets a proposed plan, then continues in Studio or asks the BuddhistAI team. |
+| 1 | Rank AI, Browse evaluations (`/evaluations`, old address `/leaderboards`) | Reads the rankings of every evaluation. Signed in, first sees "Your evaluations": the ones they were invited to grade and have not finished, and the ones they created, last changed first ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)). |
+| 2 | Rank AI, Grade responses (`/evaluate`) | Grades AI answers in an evaluation that is open to them. |
+| 2a (builds an AI) | Rank AI, Grade responses with the method Rule-based grading (`/evaluate?method=script`, the link "submit their answers" under the heading) | Downloads the inputs of a rule-based evaluation, runs their model or skill, and uses "Submit outputs". |
+| 3 | Rank AI, Create and manage (`/studio`) | Signs in and creates an evaluation with their own material, or one from AI test papers (`/tests`) (an exam paper can be sent to grading by people or by an AI). |
+| 3a (prefers to delegate) | Rank AI, Get help with an evaluation (`/evaluations/help`) | Describes the goal, gets a proposed plan, then continues in Studio or asks the BuddhistAI team. |
 | 4 | Browse evaluations | Finds their evaluation under "Created by you", opens it in Studio, and from there reads the results when it is done. |
 
 ## Pages this journey touches
