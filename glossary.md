@@ -83,7 +83,7 @@ The words we use on our sites and in our repos, in plain English. Missing a word
 : The option with the highest score for a task and language.
 
 **Most efficient**
-: The option with the highest score among those that cost at most a fifth (20%) of the Best performance. Often a smaller model with a good skill.
+: The option with the highest score among those that cost at most a fifth (20%) of the Best performance. It says "To be decided" until the costs are measured. Often a smaller model with a good skill.
 
 **Cost**
 : What one pass over the benchmark costs, from the tokens used and the model's list price. Shown per 100 pages where possible.
