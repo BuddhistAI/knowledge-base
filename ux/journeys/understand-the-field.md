@@ -28,7 +28,8 @@ updated: 2026-12-22
 | # | Where | What the person does |
 | --- | --- | --- |
 | 0 | Home, "How it works: three steps" | Reads where every result comes from: an exam paper, a test, the results ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-three-steps.md)). |
-| 0b | Best AI for your work, Overview (`/find`) | Reads first which main tasks have no results at all, and which have none in the language. Then sees one large bar chart for each main kind of work, with what it covers and who graded, and the best three AIs of every other test side by side ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-rankings-with-charts.md)). |
+| 0b | Home, "Now on BuddhistAI" | Sees what is new (tests and results) and one gap where help is needed, another one every day ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-overview-and-homepage.md)). |
+| 0c | Best AI for your work, Overview (`/find`) | Sees the best three AIs of each main kind of work side by side, with what each ranking covers, who graded and when. Sees the gaps in the same place: a column with empty bars has no public result, and a column says when no result is marked as the chosen language ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-overview-and-homepage.md)). |
 | 1 | Home, "Help make authentic Dharma available to everyone who uses AI" | Reads what money pays for (AI testing, human graders), sees the supporters, and the links to the reported budget and to Partners. |
 | 2 | Support, Give (`/support#give`) | Chooses a purpose (a wish, not a promise), chooses to be named or not, gets a reference and opens the payment page (Stripe, in the name of WeBuddhist, the executing partner). |
 | 3 | Support, Reported inference budget (`/support#budget`) | Reads what the budget shows and what it does not show. |
