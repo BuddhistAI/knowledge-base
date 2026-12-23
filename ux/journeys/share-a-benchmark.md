@@ -34,6 +34,7 @@ updated: 2026-12-23
 | 2a | The page of the paper (`/tests/paper/<id>`) | Reads the questions, changes the paper, and sees the tests that use it. The button "Start a test" goes to Test AIs with this paper. |
 | 3 | "Share exam papers" → Partners, "Become a partner" | An institution writes to the team in private (the form "Get help with a test", with an account) or in public (GitHub Discussions), and agrees what is shared, what stays private and how it is credited. |
 | 4 | Test AIs, then Best AI for your work | The paper is used in one or more tests, and the results of a public test appear there. |
+| 5 | Optional: [Create and improve a skill with your AI](https://buddhistai.org/docs#improve-a-skill) | Copies a second text into their own AI. With the practice examples of the benchmark, it improves a skill step by step, or with GEPA on the person's own computer and at their own cost. Then the AI is tested without a skill, with the old skill and with the new skill ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-23-create-and-improve-a-skill-with-your-ai.md)). |
 
 ## Pages this journey touches
 
