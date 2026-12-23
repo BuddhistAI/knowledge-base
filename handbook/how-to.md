@@ -91,7 +91,7 @@ Repo: buddhist-benchmarks. Format: [docs/results.md](https://github.com/Buddhist
 6. CI rebuilds `LEADERBOARD.md`, the README table, `STATE.md` and the site, and publishes the results table to Hugging Face.
 7. **Update the homepage by hand:** the leaderboard preview on https://buddhistai.github.io/ is a `rows` array in buddhistai.github.io `index.html` (search for `const rows=`). Copy the new numbers there. (Planned: read them from the leaderboard data instead.)
 
-Best performance = highest headline score among shippable skills on the latest data version. Most efficient = highest score among options that cost at most 20% of the best performance. The script picks both. While one of the two costs is an estimate (`usage.estimated: true`), Most efficient says "To be decided"; a new run that logs its tokens decides it.
+Best performance = highest headline score among shippable skills on the latest data version. Most efficient = highest score among options that cost at most 20% of the best performance. The script picks both. While one of the two costs is an estimate (`usage.estimated: true`), Most efficient says "To be measured"; a new run that logs its tokens settles it.
 
 ## Promote a winner to buddhist-skills
 
