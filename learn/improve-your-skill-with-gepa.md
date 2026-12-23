@@ -13,6 +13,8 @@ summary: "Tutorial 5: let GEPA rewrite your skill's instructions to raise its sc
 
 **You need:** Python 3, an Anthropic API key, and a scorer that gives feedback (Tutorials [1](run-the-scorer.md) and [3](write-your-first-skill.md)).
 
+**Not a programmer?** Give your own AI the text on [Create and improve a skill with your AI](https://buddhistai.org/docs#improve-a-skill).
+
 ## Cost warning
 
 GEPA calls models hundreds of times. **Always set a limit** (`--auto light` or `--max-calls`). Use a **small but varied** training set (about 24 + 24 items). **Never** train on the test set.
