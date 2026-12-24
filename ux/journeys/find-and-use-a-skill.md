@@ -2,8 +2,8 @@
 title: "Journey: Find and use a skill"
 id: find-and-use-a-skill
 personas: [translator, project-lead]
-version: 0.6.0
-updated: 2026-12-22
+version: 0.6.1
+updated: 2026-12-24
 ---
 
 # Journey: Find and use a skill
@@ -26,7 +26,7 @@ updated: 2026-12-22
 
 ## Steps on buddhistai.org (2026-12-22)
 
-The app at [buddhistai.org](https://buddhistai.org) has a top menu with three pages: Best AI for your work, Test AIs, Exam papers for AI. The logo opens Home ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-three-steps.md)). Home shows the whole site as three steps: 1 an exam paper, 2 a test, 3 the results. Each of the three pages shows its step and leads to the next one. A button with a globe at the top right shows the language in use and opens a menu with the four languages (each in its own script, with its English name) and the appearance: Same as device, Light, Dark ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)).
+The app at [buddhistai.org](https://buddhistai.org) has a top menu with four pages: Best AI for your work, Test AIs, Exam papers for AI, Improve AI. The logo opens Home ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-22-three-steps.md)). Home shows the whole site as three steps: 1 an exam paper, 2 a test, 3 the results. Each of the first three pages shows its step and leads to the next one. A button with a globe at the top right shows the language in use and opens a menu with the four languages (each in its own script, with its English name) and the appearance: Same as device, Light, Dark ([design](https://github.com/BuddhistAI/arena_frontend/blob/main/docs/designs/2026-12-21-header-home-yours.md)).
 
 | # | Where | What the person does |
 | --- | --- | --- |
